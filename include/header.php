@@ -90,9 +90,9 @@ if(isset($_SESSION['loggedUserId'])) {
           <?php echo $user_details['FirstName']; ?>
         </a>
         <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
-          <a class="dropdown-item" href="../../Hotel-Management-System-Ajax-PHP-Mysql-master/client/dashboard.php">Dashboard</a>
-          <a class="dropdown-item" href="../../Hotel-Management-System-Ajax-PHP-Mysql-master/client/account.php">Edit Profile</a>
-          <a class="dropdown-item" href="../../Hotel-Management-System-Ajax-PHP-Mysql-master/destroy.php">Log Out</a>
+          <a class="dropdown-item" href="../../EkDantayHotel/client/dashboard.php">Dashboard</a>
+          <a class="dropdown-item" href="../../EkDantayHotel/client/account.php">Edit Profile</a>
+          <a class="dropdown-item" href="../../EkDantayHotel/logout.php">Log Out</a>
         </div>
       </li>   
         </ul>

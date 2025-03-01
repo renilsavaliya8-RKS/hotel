@@ -246,7 +246,7 @@
           <div class="card-body">
             <h4 class="card-title">Suite Sojourns</h4>
             <p class="card-text">Exceptional value for a superlative experience with Wi-Fi, breakfast and more.</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -259,7 +259,7 @@
             <h4 class="card-title">Short Break</h4>
             <p class="card-text">Capture a lifetime of great memories. 
               Includes Wi-Fi, Breakfast and more</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -272,7 +272,7 @@
             <h4 class="card-title">Wellness</h4>
             <p class="card-text">Capture a lifetime of great memories.
                Includes Wi-Fi, Breakfast and more</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -285,7 +285,7 @@
             <h4 class="card-title">Accommodation</h4>
             <p class="card-text"> Apartments which
                         are the epitome of Indian grace and style</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -304,7 +304,7 @@
             <h4 class="card-title">City Gateway</h4>
             <p class="card-text">Discover exquisite weekend getaways in the comfort of your own city. Enjoy breakfast,
                        savings on dining & spa, and more</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -317,7 +317,7 @@
             <h4 class="card-title">Conference</h4>
             <p class="card-text">Ten distinct dining destinations featuring Indian & international 
               cuisine along with well appreciated and prized beverages</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -330,7 +330,7 @@
             <h4 class="card-title">Wedding</h4>
             <p class="card-text">Dream up a traditional Indian wedding and turn it into
                an event extraordinaire. Encapsulate the memorable moments into reality</p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>
@@ -344,7 +344,7 @@
             <p class="card-text">The Killi, Kaveri and Tanjore meeting rooms are the perfect combination
                of space and audio visual equipments
             </p>
-            <a class="btn btn-primary">Button</a>
+            
           </div>
         </div>
       </div>

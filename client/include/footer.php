@@ -103,7 +103,7 @@
             <h6 class="text-uppercase fw-bold mb-4">
               Contact
             </h6>
-            <p><i class="fas fa-home me-3"></i> Address:No. 63, Mount Road, Guindy,Chennai-India</p>
+            <p><i class="fas fa-home me-3"></i> 101, shivalik Shilp ,Iskon Cross RD,Sanidhya,Ahmedabad,Gujarat-380015</p>
             <p>
               <i class="fas fa-envelope me-3"></i>
              elite@gmail.com

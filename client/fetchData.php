@@ -203,6 +203,7 @@ if(isset($_POST['roomBooking'])){
                                         $roomBooking .='<form action="../include/pdf.php" method="POST" ><div class="time">
                                         <input type="hidden" value="'.$row['BookingId'].'"  name="bookingId" />
                                         <button type="submit" class="btn btn-primary btn-sm">Bill</button>
+                                        <a href="#" class="btn btn-danger btn-sm" onclick="confirm(\'Are you sure ? Do you want to Cancel this Booking \') && setCancel(\''.$row["BookingId"].'\')">Cancel</a>
                                         <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                         </div></form> 	 ';
                                     }

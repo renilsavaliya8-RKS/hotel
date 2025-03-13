@@ -30,6 +30,7 @@
 <?php 
 include('functions.php');
 include('general.php');
+include('check_remember_me.php');
 
 if(isset($_SESSION['loggedUserId'])) {
     $id = $_SESSION['loggedUserId'];

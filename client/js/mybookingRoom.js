@@ -46,34 +46,34 @@ function setPaid(bID){
 
 // set the status cancel
 
-function setCancel(bookingId){
-    console.log(bookingId);
-    $.ajax({
-      url:"status_functions.php",
-      type:"POST",
-      data:{
-        roomBookingCancel : true,
-        bookingId:bookingId
-      },
-      success:function(data){      
-        console.log("success");
-        console.log(data);
-        var json = JSON.parse(data);
-        if(json['error']!=""){
-            roomBooking("","",json['error']);
-        }else{
-            roomBooking("",json['msg'],"");
-        }
+// function setCancel(bookingId){
+//     console.log(bookingId);
+//     $.ajax({
+//       url:"status_functions.php",
+//       type:"POST",
+//       data:{
+//         roomBookingCancel : true,
+//         bookingId:bookingId
+//       },
+//       success:function(data){      
+//         console.log("success");
+//         console.log(data);
+//         var json = JSON.parse(data);
+//         if(json['error']!=""){
+//             roomBooking("","",json['error']);
+//         }else{
+//             roomBooking("",json['msg'],"");
+//         }
         
          
-     },
-     error: function(data){
-         console.log("error");
-         console.log(data);
-     }
-    });
+//      },
+//      error: function(data){
+//          console.log("error");
+//          console.log(data);
+//      }
+//     });
 
-}
+// }
 
 
 // Document Ready Function 

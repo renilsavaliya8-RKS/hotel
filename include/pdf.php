@@ -1,219 +1,203 @@
 <?php
 include("functions.php");
+require('fpdf/fpdf.php');
+require __DIR__ . '/../vendor/autoload.php';
 
-// -------------------------------------------- Room Booking Pdf ------------------------------------
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
+// Function to generate PDF
+function generatePDF($result, $isRoomBooking = true) {
+    $pdf = new FPDF();
+    $pdf->AddPage();
+
+    // Add blue background for the header
+    $pdf->SetFillColor(5, 217, 255);
+    $pdf->Rect(0, 0, 210, 40, 'F');
+
+    // Add hotel logo
+    $pdf->Image('C:\xampp\htdocs\EkDantayHotel\assets\picture\blue.black.ekdantay.png', 10, 0, 40);
+
+    // Hotel Name in Header
+    $pdf->SetFont('Arial', 'B', 20);
+    $pdf->SetTextColor(255, 255, 255);
+    $pdf->Cell(0, 20, "Ek Dantay Hotel", 0, 1, 'C');
+    $pdf->Ln(10);
+
+    // Invoice Title
+    $pdf->SetFont('Arial', 'B', 18);
+    $pdf->SetTextColor(0, 0, 0);
+    $pdf->Cell(0, 10, $isRoomBooking ? "ROOM BOOKING INVOICE" : "EVENT BOOKING INVOICE", 0, 1, 'C');
+    $pdf->Ln(5);
+
+    // Draw bordered box
+    $pdf->SetLineWidth(0.5);
+    $pdf->Rect(10, 50, 190, 180);
+
+    // User Details
+    $pdf->SetFont('Arial', '', 12);
+    $pdf->Ln(10);
+    $pdf->Cell(100, 8, "User Name", 0, 0);
+    $pdf->Cell(50, 8, ": " . $result['FirstName'], 0, 1);
+
+    $pdf->Cell(100, 8, "Email", 0, 0);
+    $pdf->Cell(50, 8, ": " . $result['Email'], 0, 1);
+
+    $pdf->Cell(100, 8, "Phone Number", 0, 0);
+    $pdf->Cell(50, 8, ": " . $result['Phone_number'], 0, 1);
+    $pdf->Ln(5);
+
+    // Booking Details
+    $pdf->SetFillColor(200, 200, 200);
+    $pdf->SetFont('Arial', 'B', 12);
+    $pdf->Cell(180, 10, $isRoomBooking ? "ROOM BOOKING DETAILS" : "EVENT BOOKING DETAILS", 1, 1, 'C', true);
+
+    $pdf->SetFont('Arial', '', 12);
+
+    if ($isRoomBooking) {
+        $pdf->Cell(100, 8, "Check-in Date", 1);
+        $pdf->Cell(80, 8, $result['CheckIn'], 1, 1);
+
+        $pdf->Cell(100, 8, "Check-out Date", 1);
+        $pdf->Cell(80, 8, $result['CheckOut'], 1, 1);
+
+        $pdf->Cell(100, 8, "No of Guests", 1);
+        $pdf->Cell(80, 8, $result['NoOfGuest'], 1, 1);
+
+        $pdf->Cell(100, 8, "Room Type", 1);
+        $pdf->Cell(80, 8, $result['RoomType'], 1, 1);
+
+        $pdf->Cell(100, 8, "Room Number", 1);
+        $pdf->Cell(80, 8, $result['RoomNumber'], 1, 1);
+    } else {
+        $pdf->Cell(100, 8, "Event Date", 1);
+        $pdf->Cell(80, 8, $result['Event_date'], 1, 1);
+
+        $pdf->Cell(100, 8, "Event Time", 1);
+        $pdf->Cell(80, 8, $result['EventTime'], 1, 1);
+
+        $pdf->Cell(100, 8, "Package (Hrs)", 1);
+        $pdf->Cell(80, 8, $result['Package'] . " Hrs", 1, 1);
+
+        $pdf->Cell(100, 8, "Event Type", 1);
+        $pdf->Cell(80, 8, $result['EventType'], 1, 1);
+
+        $pdf->Cell(100, 8, "Hall Number", 1);
+        $pdf->Cell(80, 8, $result['HallNumber'], 1, 1);
+    }
+
+    // Payment Details
+    $pdf->Ln(5);
+    $pdf->SetFont('Arial', 'B', 12);
+    $pdf->SetFillColor(200, 200, 200);
+    $pdf->Cell(180, 10, "PAYMENT DETAILS", 1, 1, 'C', true);
+
+    $pdf->SetFont('Arial', '', 12);
+    $pdf->Cell(100, 8, "Date of Booking", 1);
+    $pdf->Cell(80, 8, $result['Date'], 1, 1);
+
+    $pdf->Cell(100, 8, "Total Amount", 1);
+    $pdf->Cell(80, 8, "Rs." . $result['Amount'], 1, 1);
+
+    $pdf->Cell(100, 8, "Status", 1);
+    $pdf->SetTextColor(0, 255, 0);
+    $pdf->Cell(80, 8, $result['Status'], 1, 1);
+
+    // Footer
+    $pdf->Ln(15);
+    $pdf->SetFont('Arial', 'I', 14);
+    $pdf->SetTextColor(0, 0, 0);
+    $pdf->Cell(0, 10, "Thank you for booking with Ek Dantay Hotel!", 0, 1, 'C');
+
+    ob_clean();
+    $pdfPath = __DIR__ . '/invoice.pdf';
+    $pdf->Output($pdfPath, 'F');
+
+    return $pdfPath;
+}
+
+// Function to send email with PDF
+function sendEmailWithPDF($recipientEmail, $pdfPath) {
+    $mail = new PHPMailer(true);
+
+    try {
+        $mail->isSMTP();
+        $mail->Host = 'smtp.gmail.com';
+        $mail->SMTPAuth = true;
+        $mail->Username = 'mahimangaming39@gmail.com';
+        $mail->Password = 'bzci yqyw zcev diqj';
+        $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+        $mail->Port = 587;
+
+        $mail->setFrom('mahimangaming39@gmail.com', 'Ek Dantay Hotel');
+        $mail->addAddress($recipientEmail);
+        $mail->Subject = 'Your Booking Invoice';
+        $mail->Body = 'Dear Customer, please find your invoice attached.';
+
+        if (file_exists($pdfPath)) {
+            $mail->addAttachment($pdfPath);
+        } else {
+            echo "❌ PDF file not found!";
+            return;
+        }
+
+        if ($mail->send()) {
+            echo "✅ Email sent successfully!";
+        } else {
+            echo "❌ Email could not be sent!";
+        }
+        if ($mail->send()) {
+            echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+            echo "<script>
+                Swal.fire({
+                    title: 'DONE 👍',
+                    text: '✅ Email sent successfully!',
+                    icon: 'success'
+                }).then(() => {
+                    window.location.href = '../index.php'; 
+                });
+            </script>";
+        } else {
+            echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+            echo "<script>
+                Swal.fire({
+                    title: 'Oops!!!',
+                    text: '❌ Email could not be sent. Please try again!',
+                    icon: 'error'
+                }).then(() => {
+                    window.location.href = '../index.php'; 
+                });
+            </script>";
+        }
+        
+    } catch (Exception $e) {
+        echo "❌ Mailer Error: " . $mail->ErrorInfo;
+    }
+}
+
+// Handle Room Booking
 if (isset($_POST['bookingId'])) {
     $bId = $_POST['bookingId'];
-
-    // Database query
-    $SQL = "SELECT rm.*, rt.RoomType, rl.RoomNumber, us.FirstName, us.Email, us.ContactNo 
-        FROM room_booking rm 
-        INNER JOIN room_list rl ON rl.RoomId = rm.RoomId
-        INNER JOIN room_type rt ON rl.RoomTypeId = rt.RoomTypeId 
-        INNER JOIN users_details us ON us.Userid = rm.User_id 
-        WHERE BookingId = '$bId'";
-
+    $SQL = "SELECT rm.*, rt.RoomType, rl.RoomNumber, us.FirstName, us.Email FROM room_booking rm
+            INNER JOIN room_list rl ON rl.RoomId = rm.RoomId
+            INNER JOIN room_type rt ON rl.RoomTypeId = rt.RoomTypeId
+            INNER JOIN users_details us ON us.Userid = rm.User_id
+            WHERE BookingId ='$bId'";
 
     $query = mysqli_query($con, $SQL);
     $result = mysqli_fetch_assoc($query);
 
-    // Debugging output (remove this line in production)
-    print_r($result); // Debugging purpose only
-
-    require('fpdf/fpdf.php');
-    $pdf = new FPDF();
-    $pdf->AddPage();
-
-    // Check if the image exists before adding it to the PDF
-    $imagePath = 'C:\xampp\htdocs\EkDantayHotel\assets\picture\blue.black.ekdantay.png';
-    if (file_exists($imagePath)) {
-        $pdf->Image($imagePath, 10, -5, 50);
-    } else {
-        // Display a placeholder message if the image is missing
-        $pdf->SetFont('Arial', 'B', 10);
-        $pdf->Cell(0, 10, 'Image not found: ' . $imagePath, 0, 1, 'C');
-    }
-
-    $pdf->SetFont('Arial', 'B', 30);
-    $pdf->Cell(200, 5, "EK DANTAY HOTEL", 0, 0, 'C');
-    $pdf->Ln(15);
-
-    $pdf->SetFont('Times', '', 20);
-    $pdf->Cell(180, 5, "ROOM BOOKING BILL", 0, 0, 'C');
-    $pdf->Ln(30);
-
-    $pdf->SetFont('Arial', '', 15);
-    $pdf->Cell(100, 5, "User Name ", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['FirstName'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Email", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['Email'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Phone Number", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['Phone_number'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Checkin Date", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['CheckIn'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Checkout Date", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['CheckOut'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "No of Guest", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['NoOfGuest'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Room Type", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['RoomType'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Room Number", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['RoomNumber'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Date of Booking", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['Date'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Total Amount", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['Amount'], 0, 0);
-    $pdf->Ln(20);
-
-    $pdf->Cell(100, 5, "Status", 0, 0, 'C');
-    $pdf->Cell(20, 5, ":", 0, 0);
-    $pdf->Cell(50, 5, $result['Status'], 0, 0);
-    $pdf->Ln(20);
-
-    // Clear output buffer before sending the PDF
-    ob_clean();
-
-    $pdf->Output('D', 'Booking_Invoice.pdf');
+    $pdfPath = generatePDF($result, true);
+    sendEmailWithPDF($result['Email'], $pdfPath);
 }
-?>
 
-
-// -------------------------------------------- Event Bo0king Pdf ------------------------------------
-
-
-if(isset($_POST['eventBookingId'])){
+// Handle Event Booking
+if (isset($_POST['eventBookingId'])) {
     $bId = $_POST['eventBookingId'];
+    $query = mysqli_query($con, "SELECT * FROM event_booking WHERE BookingId ='$bId'");
+    $result = mysqli_fetch_assoc($query);
 
-
-    $SQL = "SELECT em.*,et.EventType,el.HallNumber,us.FirstName FROM event_booking em 
-                        inner join event_list el on el.EventId = em.EventId
-                        inner join event_type et on el.EventTypeId = et.EventTypeId 
-                        inner join users_details us on us.Userid = em.User_id 
-                        WHERE BookingId ='$bId'"; 
-    
-    $query=mysqli_query($con,$SQL);
-    $result=mysqli_fetch_assoc($query);
-    echo $result;
-
-    //  ob_end_clean();
-
-    require('fpdf/fpdf.php');
-    $pdf = new FPDF();
-    $pdf->AddPage();
-
-    $pdf->SetFont('Arial','B',16);
-    $pdf->SetFont('helvetica','',10);
-    $pdf->SetFont('Arial','B',30);
-    $pdf->Cell(200,5,"THE HOTEL ELITE",0,0,'C');
-    $pdf->Ln(15);
-
-    $pdf->SetFont('Times','',20);
-    $pdf->Cell(200,5,"EVENT BOOKING BILL",0,0,'C');
-    $pdf->Ln(30);
-
-    $pdf->SetFont('Arial','',15);	
-    $pdf->Cell(100,5,"User Name ",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['FirstName'],0,0);
-    $pdf->Ln(15);
-
-    $pdf->Cell(100,5,"Email",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Email'],0,0);
-    $pdf->Ln(15);
-
-    $pdf->Cell(100,5,"Phone Number",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Phone_number'],0,0);
-    $pdf->Ln(15);
-
-
-    $pdf->Cell(100,5,"Event Date",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Event_date'],0,0);
-    $pdf->Ln(15);
-    
-
-    $pdf->Cell(100,5,"Event Time",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['EventTime'],0,0);
-    $pdf->Ln(15);
-
-    $pdf->Cell(100,5,"Package",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Package']."Hrs",0,0);
-    $pdf->Ln(15);
-
-    $pdf->Cell(100,5,"No of Guest",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['NoOfGuest'],0,0);
-    $pdf->Ln(15);
-
-    
-    $pdf->Cell(100,5,"Event Type",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['EventType'],0,0);
-    $pdf->Ln(15);
-
-    
-    $pdf->Cell(100,5,"Hall Number",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['HallNumber'],0,0);
-    $pdf->Ln(15);
-
-    
-    $pdf->Cell(100,5,"Date of Booking",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Date'],0,0);
-    $pdf->Ln(15);
-
-
-    $pdf->Cell(100,5,"Total Amount",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Amount'],0,0);
-    $pdf->Ln(15);
-
-    
-    $pdf->Cell(100,5,"Status",0,0,'C');
-    $pdf->Cell(20,5,":",0,0);
-    $pdf->Cell(50,5,$result['Status'],0,0);
-    $pdf->Ln(15);
-
-
-    ob_clean() ;
-
-    $pdf->output();
- 
-    
+    $pdfPath = generatePDF($result, false);
+    sendEmailWithPDF($result['Email'], $pdfPath);
 }
-
-
 ?>

@@ -1,0 +1,20 @@
+{
+    "name": "admin/ek-dantay-hotel",
+    "autoload": {
+        "psr-4": {
+            "Admin\\EkDantayHotel\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mahiman1506",
+            "email": "mahimangaming39@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.9",
+        "tecnickcom/tcpdf": "^6.8",
+        "mpdf/mpdf": "^8.2",
+        "dompdf/dompdf": "^3.1"
+    }
+}

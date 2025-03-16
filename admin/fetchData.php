@@ -395,7 +395,6 @@ $returnData.='<div class="col-12 alert alert-danger">' . $_POST["error"] . '</di
                           $roomTable .=' <td>
                           <a href="#" class="btn btn-primary btn-sm" onclick="setPaid(\''.$row["BookingId"].'\')">Pay</a>
                           <a href="#" class="btn btn-danger btn-sm" onclick="confirm(\'Are you sure ? Do you want to Cancel this Booking \') && setReject(\''.$row["BookingId"].'\')">Cancel</a>
-                         
                           </td>	 ';
                           }
                           else if ($row['Status']=="Paid"){

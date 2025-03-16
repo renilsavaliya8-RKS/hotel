@@ -73,9 +73,9 @@
  
  <!-- Page Content -->
 
- <section class="py-5 white-section" id="introduction" >
+ <!-- <section class="py-5 white-section" id="introduction" >
    <div class="container">
-     <h1 class="display-4 title"><?php echo $general_setting['Name'] ?>,luxury collections ,chennai.</h1>
+     <h1 class="display-4 title"><?php //echo $general_setting['Name'] ?>,luxury collections ,chennai.</h1>
      <p class="lead">The well-connected roads with transportation system and with safty measures of clients</p>
    </div>
 
@@ -116,74 +116,91 @@
                </p>
                
       </div>       
-   </section>    
+   </section>     -->
    
    <!--Hotel Features-->
        
    <section class="py-5 colored-section" id="grid" >
        
            <div class="container">
-           <div class="row">
+              <div class="row g-4 mb-5">
+                
+                <!-- CITY GETAWAY CARD -->
+                <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
+                    <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                        <img src="assets/picture/common/summing.jpg" class="card-img-top" alt="City Getaway" style="height:200px;border-radius:0px 20px;">
+                        <div class="card-body">
+                            <h3 class="card-title">CITY GETAWAY</h3>
+                            <p class="card-text">Discover exquisite weekend getaways in the comfort of your own city. Enjoy breakfast, Wi-Fi, happy hours, savings on dining & spa, and more.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ACCOMMODATION CARD -->
+                <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
+                    <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                        <img src="assets/picture/common/accomadation.jpg" class="card-img-top" alt="Accommodation" style="height:200px;border-radius:0px 20px;">
+                        <div class="card-body">
+                            <h3 class="card-title">ACCOMMODATION</h3>
+                            <p class="card-text">With 506 rooms, 78 luxuriously appointed service apartments & 16 palatial suites, epitomizing Indian grace and style.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DINING CARD -->
+                <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
+                    <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                        <img src="assets/picture/common/well.jpg" class="card-img-top" alt="Dining" style="height:200px;border-radius:0px 20px;">
+                        <div class="card-body">
+                            <h3 class="card-title">DINING</h3>
+                            <p class="card-text">Ten distinct dining destinations featuring Indian & international cuisine, along with some of the world's most well-appreciated and prized beverages.</p>
+                        </div>
+                    </div>
+                </div>
+          </div>
                
-               <div class="col-xs-12 col-sm-6 col-md-4 cd-lg-4">
-               <div class="box container text-center">
-                  <img class='img mb-4' src='assets/picture/common/summing.jpg' alt='Image Error' width='350px' height='200px'>
-                       <center><h3>CITY GETAWAY</h3></center>
-                   <p class="mb-4">Discover exquisite weekend getaways in the comfort of your own city. Enjoy breakfast,
-                        Wi-Fi, happy hours, savings on dining & spa, and more.</p>
-                      
-               </div>
-               </div>
-               
-               <div class="col-xs-12 col-sm-6 col-md-4 cd-lg-4">
-               <div class="box container text-center">
-                   <img class='img mb-4' src='assets/picture/common/accomadation.jpg' alt='Image Error'  width='350px' height='200px'>
-                   <center><h3>ACCOMMODATION</h3></center>
-                   <p class="mb-4">With 506 rooms, 78 luxuriously appointed service apartments & 16 palatial suites which
-                        are the epitome of Indian grace and style.</p>
+
+
+                                <div class="row g-4 mb-5">
+                        
+                        <!-- WELLNESS CARD -->
+                        <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
+                            <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                                <img src="assets/picture/common/dining.jpg" class="card-img-top" alt="Wellness" style="height:200px;border-radius:0px 20px;">
+                                <div class="card-body">
+                                    <h3 class="card-title">WELLNESS</h3>
+                                    <p class="card-text">Embodying our commitment to holistic wellbeing, ITC Grand Chola offers facilities that provide healthier options for a better stay.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SHORT BREAK CARD -->
+                        <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
+                            <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                                <img src="assets/picture/common/suits.jpg" class="card-img-top" alt="Short Break" style="height:200px;border-radius:0px 20px;">
+                                <div class="card-body">
+                                    <h3 class="card-title">SHORT BREAK</h3>
+                                    <p class="card-text">Capture a lifetime of great memories. Includes Wi-Fi, Breakfast, and more.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SUITE SOJOURNS CARD -->
+                        <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
+                            <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                                <img src="assets/picture/common/away.jpg" class="card-img-top" alt="Suite Sojourns" style="height:200px;border-radius:0px 20px;">
+                                <div class="card-body">
+                                    <h3 class="card-title">SUITE SOJOURNS</h3>
+                                    <p class="card-text">Exceptional value for a superlative suite experience with airport transfers, Wi-Fi, breakfast, and more.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+           </div>
+
            
-               </div>
-               </div>
-               
-               <div class="col-xs-12  col-sm-6 col-md-4 cd-lg-4">
-               <div class="box container text-center">
-                   <img class='img mb-4' src='assets/picture/common/well.jpg' alt='Image Error'  width='350px' height='200px'> 
-                   <center><h2>DINING</h2></center>
-                   <p class="mb-4">Ten distinct dining destinations featuring Indian & international cuisine along with some of the world's most well appreciated and prized beverages.</p>
-                   
-               </div>
-               </div>
-             </div>
-               <div class="row">
-               
-                   <div class="col-xs-12  col-sm-6 col-md-4 cd-lg-4">
-                   <div class="box container text-center">
-                       <img class='img mb-4' src='assets/picture/common/dining.jpg' alt='Image Error' width='350px' height='200px'>
-           
-                       <center><h2>WELLNESS</h2></center>
-                       <p class="mb-4">Embodying our commitment to holistic wellbeing, ITC Grand Chola offers facilities that provide healthier options for a better stay.</p>
-                       
-                   </div>
-                   </div>
-                   
-                   <div class="col-xs-12 col-sm-6 col-md-4 cd-lg-4">
-                   <div class="box container text-center">
-                       <img class='img mb-4' src='assets/picture/common/suits.jpg' alt='Image Error' width='350px' height='200px'>
-                       <center><h2>SHORT BREAK</h2></center>
-                       <p class="mb-4">Capture a lifetime of great memories. Includes Wi-Fi, Breakfast and more</p>
-               
-                   </div>
-                   </div>
-                   
-                   <div class="col-xs-12  col-sm-6 col-md-4 cd-lg-4">
-                   <div class="box container text-center">
-                       <img class='img mb-4' src='assets/picture/common/away.jpg' alt='Image Error' width='350px' height='200px'>
-                       <center><h2>SUITE SOJOURNS</h2></center>
-                        <p class="mb-4">Exceptional value for a superlative suite experience with airport transfers, Wi-Fi, breakfast and more.</p>
-                  
-                   </div>
-                   </div>
-               
            </div>
           
 
@@ -211,7 +228,7 @@
 
 <section class="colored-section pt-3" id="testiminoal-rooms">
 
-<div class="container my-4">
+<div class=" my-4">
 
 <!--Carousel Wrapper-->
 <div id="multi-item-example" class="carousel slide carousel-multi-item" data-ride="carousel">

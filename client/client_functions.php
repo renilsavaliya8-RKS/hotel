@@ -43,17 +43,56 @@ if(isset($_POST['bookRoom'])){
     if ($flag==false)
     {
        
-        echo "<script>alert('Oops! Rooms are not available..'); window.location.href='room.php'; </script>";
+        //echo "<script>alert('Oops! Rooms are not available..'); window.location.href='room.php'; </script>";
+        echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+        echo "<script>
+            document.addEventListener('DOMContentLoaded', function() {
+                Swal.fire({
+                    title: 'Oops!!',
+                    text: 'Rooms are not available..',
+                    icon: 'error'
+                }).then(() => {
+                    window.location.href = 'room.php';
+                });
+            });
+        </script>";
         
     }
       else {
+
+        echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+        echo "<script>
+            document.addEventListener('DOMContentLoaded', function() {
+                Swal.fire({
+                    title: 'Booking Successful!',
+                    text: 'Your booking has been confirmed.',
+                    icon: 'success'
+                }).then(() => {
+                    window.location.href = 'mybooking.php';
+                });
+            });
+        </script>";
+        
+
  
-        echo "<script>alert('Booking Successfull..'); window.location.href='mybooking.php'; </script>";
+        // echo "<script>alert('Booking Successfull..'); window.location.href='mybooking.php'; </script>";
 }
      
 }
 else {
-    echo "<script>alert('Oops! Rooms are not available'); window.location.href='room.php'; </script>";
+    // echo "<script>alert('Oops! Rooms are not available'); window.location.href='room.php'; </script>";
+    echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+        echo "<script>
+            document.addEventListener('DOMContentLoaded', function() {
+                Swal.fire({
+                    title: 'Oops!!',
+                    text: 'Rooms are not available..',
+                    icon: 'error'
+                }).then(() => {
+                    window.location.href = 'room.php';
+                });
+            });
+        </script>";
 }
 
 
@@ -102,18 +141,56 @@ if(isset($_POST['bookEvent'])){
     if ($flag==false)
     {
        
-        echo "<script>alert('Oops! Event hall are not available..'); window.location.href='event.php'; </script>";
+        // echo "<script>alert('Oops! Event hall are not available..'); window.location.href='event.php'; </script>";
+        echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+        echo "<script>
+            document.addEventListener('DOMContentLoaded', function() {
+                Swal.fire({
+                    title: 'Oops!!',
+                    text: 'Event hall is not available..',
+                    icon: 'error'
+                }).then(() => {
+                    window.location.href = 'event.php';
+                });
+            });
+        </script>";
+
         
     }
       else {
  
-        echo "<script>alert('Booking Successfull..');window.location.href='mybooking.php'; </script>";
+        // echo "<script>alert('Booking Successfull..');window.location.href='mybooking.php'; </script>";
+        echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+        echo "<script>
+            document.addEventListener('DOMContentLoaded', function() {
+                Swal.fire({
+                    title: 'Booking Successful!',
+                    text: 'Your booking has been confirmed.',
+                    icon: 'success'
+                }).then(() => {
+                    window.location.href = 'mybooking.php';
+                });
+            });
+        </script>";
+
 
 }
      
 }
 else {
-    echo "<script>alert('Oops! Active Event halls are not available'); window.location.href='room.php'; </script>";
+    // echo "<script>alert('Oops! Active Event halls are not available'); window.location.href='room.php'; </script>";
+    echo "<script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>";
+        echo "<script>
+            document.addEventListener('DOMContentLoaded', function() {
+                Swal.fire({
+                    title: 'Oops!!',
+                    text: 'Event hall is not available..',
+                    icon: 'error'
+                }).then(() => {
+                    window.location.href = 'event.php';
+                });
+            });
+        </script>";
 }
 
 

@@ -133,8 +133,8 @@
         <div class="card about col-md-3 mt-70">
             <div class="card-content">
                 <div class="card-body about-founder p-0">
-                    <div class="profile"> <img src="assets/picture/Founder2.jpg"> </div>
-                    <div class="card-title"> Jackson Totham<br /> <small>CEO of Redbull</small> </div>
+                    <div class="profile"> <img src="assets/picture/meet.jpg"> </div>
+                    <div class="card-title"> Meet<br /> <span style="font-size: 1em;">CEO of Lokmanya College</span></div>
                     <div class="card-subtitle">
                         <p> <small class="text-muted"> I really enjoyed working with them, they are Group of Professionals and they know what they're Doing </small> </p>
                     </div>
@@ -144,8 +144,8 @@
         <div class="card about col-md-3 mt-70">
             <div class="card-content">
                 <div class="card-body about-founder p-0">
-                    <div class="profile"> <img src="assets/picture/Founder 3.jpg"> </div>
-                    <div class="card-title"> David Gregory<br /> <small>Resident Dj at ibdc</small> </div>
+                    <div class="profile"> <img src="assets/picture/mahiman.jpg"> </div>
+                    <div class="card-title"> Mahiman<br /> <span style="font-size: 1em;">CO FOUNDER of Lokmanya College</span> </div>
                     <div class="card-subtitle">
                         <p> <small class="text-muted"> I always wanted cool videos of my concerts never knew whom to talk to but they are amazing! </small> </p>
                     </div>

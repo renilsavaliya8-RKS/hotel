@@ -108,7 +108,7 @@ include('../include/general.php');
               <a class="tab" href="general_setting.php">General setting</a>
 	          </li>  
 			  <li class="nav-item">
-              <a class="tab" href="../destroy.php">Logout</a>
+              <a class="tab" href="../logout.php">Logout</a>
 	          </li>
 	        </ul>
 

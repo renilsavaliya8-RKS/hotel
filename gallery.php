@@ -4,7 +4,7 @@
 <div class="photo-gallery">
         <div class="container">
             <div class="intro">
-                <h2 class="text-center">Hotel Elite Gallery</h2>
+                <h2 class="text-center">Ek Dantay Hotel</h2>
                 <p class="text-center">All of the images are capture inside our hotel Elite </p>
             </div>
             <div class="row photos">

@@ -195,7 +195,79 @@ if(isset($_POST['roomBooking'])){
                                     if($row['Status']=="Booked"){
                                         $roomBooking .=' <div class="time">
                                         <a href="#" class="btn btn-primary btn-sm" onclick="setPaid(\''.$row["BookingId"].'\')">Pay</a>
-                                        <a href="#" class="btn btn-danger btn-sm" onclick="confirm(\'Are you sure ? Do you want to Cancel this Booking \') && setCancel(\''.$row["BookingId"].'\')">Cancel</a>
+                                        
+                                        <a href="#" class="btn btn-danger btn-sm" onclick="confirmCancel(\''.$row["BookingId"].'\')">Cancel</a>
+                                          
+                                            <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+                                            <script>
+                                            function confirmCancel(bookingId) {
+                                                Swal.fire({
+                                                    title: "Are you sure?",
+                                                    text: "You was not be able to revert this!",
+                                                    icon: "warning",
+                                                    showCancelButton: true,
+                                                    confirmButtonColor: "#3085d6",
+                                                    cancelButtonColor: "#d33",
+                                                    confirmButtonText: "Yes, cancel it!"
+                                                }).then((result) => {
+                                                    if (result.isConfirmed) {
+                                                        // Send AJAX request to cancel booking
+                                                        setCancel(bookingId);
+                                                    }
+                                                });
+                                            }
+
+                                            function setCancel(bookingId) {
+                                                // Send request to cancel_booking.php via AJAX
+                                                fetch("status_functions.php", {
+                                                    method: "POST",
+                                                    headers: {
+                                                        "Content-Type": "application/x-www-form-urlencoded"
+                                                    },
+                                                    body: "BookingId=" + bookingId
+                                                })
+                                                .then(response => response.text())
+                                                .then(text => {
+                                                    console.log("Raw Response:", text); // Log raw response
+                                                    try {
+                                                        let data = JSON.parse(text); // Try to parse JSON
+                                                        console.log("Parsed JSON Response:", data); // Log parsed JSON response
+
+                                                        if (data.success) {
+                                                            Swal.fire({
+                                                                title: "Cancelled!",
+                                                                text: data.message,
+                                                                icon: "success"
+                                                            }).then(() => {
+                                                                window.location.href = "mybooking.php";   
+                                                            });
+                                                        } else {
+                                                            Swal.fire({
+                                                                title: "Error!",
+                                                                text: data.message,
+                                                                icon: "error"
+                                                            });
+                                                        }
+                                                    } catch (error) {
+                                                        console.error("JSON Parse Error:", error);
+                                                        Swal.fire({
+                                                            title: "Error!",
+                                                            text: "Invalid server response.",
+                                                            icon: "error"
+                                                        });
+                                                    }
+                                                })
+                                                .catch(error => {
+                                                    console.error("Fetch Error:", error);
+                                                    Swal.fire({
+                                                        title: "Error!",
+                                                        text: "Failed to process your request.",
+                                                        icon: "error"
+                                                    });
+                                                });
+                                            }
+                                            </script>
+
                                         <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                         </div>	 ';
                                     }
@@ -203,7 +275,42 @@ if(isset($_POST['roomBooking'])){
                                         $roomBooking .='<form action="../include/pdf.php" method="POST" ><div class="time">
                                         <input type="hidden" value="'.$row['BookingId'].'"  name="bookingId" />
                                         <button type="submit" class="btn btn-primary btn-sm">Bill</button>
-                                        <a href="#" class="btn btn-danger btn-sm" onclick="confirm(\'Are you sure ? Do you want to Cancel this Booking \') && setCancel(\''.$row["BookingId"].'\')">Cancel</a>
+                                        
+                                        <a href="#" class="btn btn-danger btn-sm" onclick="confirmCancel(\''.$row["BookingId"].'\')">
+                                                    Cancel
+                                                </a>
+
+                                                <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+                                                <script>
+                                                function confirmCancel(bookingId) {
+                                                    Swal.fire({
+                                                        title: "Are you sure?",
+                                                        text: "You wont be able to revert this!",
+                                                        icon: "warning",
+                                                        showCancelButton: true,
+                                                        confirmButtonColor: "#3085d6",
+                                                        cancelButtonColor: "#d33",
+                                                        confirmButtonText: "Yes, cancel it!"
+                                                    }).then((result) => {
+                                                        if (result.isConfirmed) {
+                                                            Swal.fire({
+                                                                title: "Cancelled!",
+                                                                text: "Your booking has been canceled.",
+                                                                icon: "success"
+                                                            }).then(() => {
+                                                                // Call the cancellation function or redirect
+                                                                setCancel(bookingId);
+                                                            });
+                                                        }
+                                                    });
+                                                }
+
+                                                function setCancel(bookingId) {
+                                                    // Perform cancellation action, e.g., send an AJAX request or redirect
+                                                    window.location.href = "mybooking.php";
+                                                }
+                                                </script>
+
                                         <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                         </div></form> 	 ';
                                     }
@@ -451,7 +558,80 @@ if(isset($_POST['eventBooking'])){
                                       if($row['Status']=="Booked"){
                                           $eventBooking .=' <div class="time">
                                           <a href="#" class="btn btn-primary btn-sm" onclick="setEventPaid(\''.$row["BookingId"].'\')">Pay</a>
-                                          <a href="#" class="btn btn-danger btn-sm" onclick="confirm(\'Are you sure ? Do you want to Cancel this Booking \') && setEventCancel(\''.$row["BookingId"].'\')">Cancel</a>
+                                          
+                                          <a href="#" class="btn btn-danger btn-sm" onclick="confirmCancel(\''.$row["BookingId"].'\')">Cancel</a>
+
+                                            <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+                                            <script>
+                                            function confirmCancel(bookingId) {
+                                                Swal.fire({
+                                                    title: "Are you sure?",
+                                                    text: "You was not be able to revert this!",
+                                                    icon: "warning",
+                                                    showCancelButton: true,
+                                                    confirmButtonColor: "#3085d6",
+                                                    cancelButtonColor: "#d33",
+                                                    confirmButtonText: "Yes, cancel it!"
+                                                }).then((result) => {
+                                                    if (result.isConfirmed) {
+                                                        // Send AJAX request to cancel booking
+                                                        setCancel(bookingId);
+                                                    }
+                                                });
+                                            }
+
+                                            function setCancel(bookingId) {
+                                                // Send request to cancel_booking.php via AJAX
+                                                fetch("status_functions.php", {
+                                                    method: "POST",
+                                                    headers: {
+                                                        "Content-Type": "application/x-www-form-urlencoded"
+                                                    },
+                                                    body: "BookingId=" + bookingId
+                                                })
+                                                .then(response => response.text())
+                                                .then(text => {
+                                                    console.log("Raw Response:", text); // Log raw response
+                                                    try {
+                                                        let data = JSON.parse(text); // Try to parse JSON
+                                                        console.log("Parsed JSON Response:", data); // Log parsed JSON response
+
+                                                        if (data.success) {
+                                                            Swal.fire({
+                                                                title: "Cancelled!",
+                                                                text: data.message,
+                                                                icon: "success"
+                                                            }).then(() => {
+                                                                window.location.href = "mybooking.php";   
+                                                            });
+                                                        } else {
+                                                            Swal.fire({
+                                                                title: "Error!",
+                                                                text: data.message,
+                                                                icon: "error"
+                                                            });
+                                                        }
+                                                    } catch (error) {
+                                                        console.error("JSON Parse Error:", error);
+                                                        Swal.fire({
+                                                            title: "Error!",
+                                                            text: "Invalid server response.",
+                                                            icon: "error"
+                                                        });
+                                                    }
+                                                })
+                                                .catch(error => {
+                                                    console.error("Fetch Error:", error);
+                                                    Swal.fire({
+                                                        title: "Error!",
+                                                        text: "Failed to process your request.",
+                                                        icon: "error"
+                                                    });
+                                                });
+                                            }
+                                            </script>
+
+
                                           <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                           </div>	 ';
                                       }

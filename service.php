@@ -48,19 +48,19 @@
         <div class="row ">
           <div class="col-lg-4">
             <img  src="assets/picture/icons/air-conditioner.png" alt="Generic placeholder image" width="80" height="80"><br>
-            <h2>Air Conditioning</h2>
+            <h2 style="color:rgb(204, 154, 72);">Air Conditioning</h2>
             <p>Ac is directly accessible from guestroom corridors.</p>
             <p><a class="btn btn-secondary" href="#" role="button">View details »</a></p>
           </div><!-- /.col-lg-4 -->
           <div class="col-lg-4">
           <img  src="assets/picture/icons/lockers.png" alt="Generic placeholder image" width="80" height="80"><br>
-            <h2>Locking System</h2>
+            <h2 style="color:rgb(204, 154, 72);">Locking System</h2>
             <p>Laguage storages for customer vacations.</p>
             <p><a class="btn btn-secondary" href="#" role="button">View details »</a></p>
           </div><!-- /.col-lg-4 -->
           <div class="col-lg-4">
           <img  src="assets/picture/icons/iron.png" alt="Generic placeholder image" width="80" height="80"><br>
-            <h2>Room Services</h2>
+            <h2 style="color:rgb(204, 154, 72);">Room Services</h2>
             <p>After washing cloths your dresses are packed by ironing.</p>
             <p><a class="btn btn-secondary" href="#" role="button">View details »</a></p>
           </div><!-- /.col-lg-4 -->
@@ -68,19 +68,19 @@
         <div class="row ">
           <div class="col-lg-4">
             <img  src="assets/picture/icons/kitchen.png" alt="Generic placeholder image" width="80" height="80"><br>
-            <h2>Kitchen services</h2>
+            <h2 style="color:rgb(204, 154, 72);">Kitchen services</h2>
             <p>Delivery time when promised; and no more than 30 minutes tops for impulse ordering.</p>
             <p><a class="btn btn-secondary" href="#" role="button">View details »</a></p>
           </div><!-- /.col-lg-4 -->
           <div class="col-lg-4">
           <img  src="assets/picture/icons/online-appointment.png" alt="Generic placeholder image" width="80" height="80"><br>
-            <h2>Online Services</h2>
+            <h2 style="color:rgb(204, 154, 72);">Online Services</h2>
             <p>Whether you book a hotel online, on the phone, or through a travel agent, it should be a simple process.</p>
             <p><a class="btn btn-secondary" href="#" role="button">View details »</a></p>
           </div><!-- /.col-lg-4 -->
           <div class="col-lg-4">
           <img  src="assets/picture/icons/muscle.png" alt="Generic placeholder image" width="80" height="80"><br>
-            <h2>Heading</h2>
+            <h2 style="color:rgb(204, 154, 72);">Heading</h2>
             <p>The facility should include at least a range of basic equipment: a StairMaster, a treadmill, a stationary bike, free weights, and floor mats.</p>
             <p><a class="btn btn-secondary" href="#" role="button">View details »</a></p>
           </div><!-- /.col-lg-4 -->
@@ -96,7 +96,7 @@
 
         <div class="row featurette">
           <div class="col-md-7 p-5 mt-4">
-            <h2 class="featurette-heading">Accomodation Services  <span class="text-muted"> Customers Care</span></h2>
+            <h2 class="featurette-heading">Accomodation Services  <span style="color:rgb(204, 154, 72);"> Customers Care</span></h2>
             <p class="lead">Ten distinct dining destinations featuring Indian & international cuisine along with some of the world's most well appreciated and prized beverages.</p>
           </div>
           <div class="col-md-5">
@@ -108,7 +108,7 @@
 
         <div class="row featurette">
           <div class="col-md-7 order-md-2 p-5 mt-4">
-            <h2 class="featurette-heading">Map Direction  <span class="text-muted"> Best Guidence</span></h2>
+            <h2 class="featurette-heading">Map Direction  <span style="color:rgb(204, 154, 72);"> Best Guidence</span></h2>
             <p class="lead">With 506 rooms, 78 luxuriously appointed service apartments & 16 palatial suites which are the epitome of Indian grace and style.</p>
           </div>
           <div class="col-md-5 order-md-1">
@@ -120,7 +120,7 @@
 
         <div class="row featurette">
           <div class="col-md-7 p-5 mt-4">
-            <h2 class="featurette-heading">Great Experience  <span class="text-muted"> Makes you feel better </span></h2>
+            <h2 class="featurette-heading">Great Experience  <span style="color:rgb(204, 154, 72);"> Makes you feel better </span></h2>
             <p class="lead">Embodying our commitment to holistic wellbeing, ITC Grand Chola offers facilities that provide healthier options for a better stay.</p>
           </div>
           <div class="col-md-5">

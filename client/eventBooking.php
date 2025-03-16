@@ -24,7 +24,7 @@ while($row = mysqli_fetch_assoc($result)){
         <div class="col-md-5 pr-lg-5 mb-5 mb-md-0">
             <img src="../assets/picture/icons/thumbs-up.png" alt="" class="img-fluid mb-3 d-none d-md-block">
             <h1>Book a Event</h1>
-            <p class="font-italic text-muted mb-0">Information provided below will be used to book a event in to your Hotel Elite account.</p>
+            <p class="font-italic text-muted mb-0">Information provided below will be used to book a event in to your Hotel Ek Dantay account.</p>
            
         </div>
 

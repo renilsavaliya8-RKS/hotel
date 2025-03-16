@@ -4,5 +4,5 @@
    $curPageName = str_replace('.php','',$withExt);
   ?>   
 <div class="parallex">
-  <h2 class="display-4 text-white font-weight-bold page-title"><?php echo ucFirst($curPageName) ?></h2>
+  <h2 class="display-4 text-black font-weight-bold page-title"><?php echo ucFirst($curPageName) ?></h2>
 </div>

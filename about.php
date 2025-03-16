@@ -4,7 +4,7 @@
 <section class="about-section bg-light p-5" >
             <div class="row">
                 <div class="col-md-12 col-lg-6 col-sm-12 mt-4">
-                    <h1 class="ml-5 mb-3 font-weight-bold text-dark">ABOUT US</h1>
+                    <h1 class="ml-5 mb-3 font-weight-bold" style="color:rgb(204, 154, 72);">ABOUT US</h1>
                     <p class="title-para ml-5">The four-star PACIFIC INTERNATIONAL Hotel is a jewel
                        of the 19th century architecture, located in the strict centre of chennai, at washington Street. 
                        Because of our prestigious location, we have  already for 150 years been a perfect haven
@@ -79,7 +79,7 @@
 <!-- about venue -->
 <div class="container py-4">
 <div class="intro py-5">
-                <h2 class="text-center">About Venue</h2>
+                <h2 class="text-center" style="color:rgb(204, 154, 72);">About Venue</h2>
                 <p class="text-center">Make the Most Of Your Time in Chennai </p>
 </div>
 <div class="row pb-4">
@@ -114,7 +114,7 @@
   <div class="container py-6">
     <div class="row mb-4 pb-5">
       <div class="col-lg-5">
-        <h2 class="display-4 font-weight-light">Our team</h2>
+        <h2 class="display-4 font-weight-light" style="color:rgb(204, 154, 72);">Our team</h2>
       </div>
     </div>
 

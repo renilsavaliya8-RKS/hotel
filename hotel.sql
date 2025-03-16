@@ -178,7 +178,7 @@ CREATE TABLE `general_settings` (
 --
 
 INSERT INTO `general_settings` (`ID`, `Name`, `Address_line1`, `Address_line2`, `City`, `State`, `Country`, `Zip_code`, `Email`, `Phone_number`, `Telephone_number`, `Description`) VALUES
-(1, 'Hotel Elite', ' Address:No. 63', 'Mount Road,Guindy', 'Chennai', 'TamilNadu', 'India', 600015, 'elite@gmail.com', 9658968555, 123456789, ' Whether you book a hotel online, on the phone, or through a travel agent, it should be a simple process.                  It should be easy to contact a knowledgeable, helpful person');
+(1, 'Hotel Ek Datay', ' Address:No. 63', 'Mount Road,Guindy', 'Chennai', 'TamilNadu', 'India', 600015, 'elite@gmail.com', 9658968555, 123456789, ' Whether you book a hotel online, on the phone, or through a travel agent, it should be a simple process.                  It should be easy to contact a knowledgeable, helpful person');
 
 -- --------------------------------------------------------
 

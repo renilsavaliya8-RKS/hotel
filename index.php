@@ -15,45 +15,45 @@
        </ol>
        <div class="carousel-inner">
          <div class="carousel-item active">
-           <img class="d-block w-100" src="assets/picture/cesourel/B.jpg" alt="First slide">
+           <img class="d-block w-100" src="assets/picture/cesourel/Service.jpg" alt="First slide">
            <div class="carousel-caption d-none d-md-block">
-               <h1 class="display-5">The Best lighting Effects</h1>
+               <h1 class="display-5" style="color:black; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(2px); padding: 20px;">The Best lighting Effects</h1>
                <p>The quality of the overall lighting scheme and its effect on mood 
                  is often dependent on the relationship between the key and fill lights...</p>
              </div>
          </div>
          <div class="carousel-item ">
-           <img class="d-block w-100" src="assets/picture/cesourel/location.jpg" alt="First slide">
+           <img class="d-block w-100 h-100 h-100" src="assets/picture/cesourel/IMG_40905.png" alt="First slide">
            <div class="carousel-caption d-none d-md-block">
-               <h1 class="display-5 text-dark">The well-connected roads and transportation system </h1>
+               <h1 class="display-5" style="color:black; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(2px); padding: 20px;">The well-connected roads and transportation system </h1>
                <p class="text-dark">Easy accessibility to commercial points and key areas in the city with best parking area...</p>
              </div>
          </div>
          <div class="carousel-item ">
-           <img class="d-block w-100" src="assets/picture/cesourel/Parking.jpg" alt="First slide">
+           <img class="d-block w-100 h-100" src="assets/picture/cesourel/IMG_55677.png" alt="First slide">
            <div class="carousel-caption d-none d-md-block">
-               <h1 class="display-5 text-dark">Sufficient capacity and convenient location of parking spaces </h1>
+               <h1 class="display-5" style="color:black; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(2px); padding: 20px;">Sufficient capacity and convenient location of parking spaces </h1>
                <p class="text-dark">A well-designed and maintained parking lot not only improves the curb appeal of the establishment...</p>
              </div>
          </div>
          <div class="carousel-item ">
-           <img class="d-block w-100" src="assets/picture/cesourel/Reception.jpg" alt="First slide">
+           <img class="d-block w-100 h-100" src="assets/picture/cesourel/IMG_62045.png" alt="First slide">
            <div class="carousel-caption d-none d-md-block">
-               <h1 class="display-5">A welcome goes beyond words, it creates a feeling of caring and gives a sense of pleasure</h1>
+               <h1 class="display-5" style="color:black; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(2px); padding: 20px;">A welcome goes beyond words, it creates a feeling of caring and gives a sense of pleasure</h1>
                <p >Easy accessibility to commercial points and key areas in the city with best parking area.</p>
              </div>
          </div> 
          <div class="carousel-item ">
-           <img class="d-block w-100" src="assets/picture/cesourel/Service.jpg" alt="First slide">
+           <img class="d-block w-100 h-100" src="assets/picture/cesourel/IMG_15372.png" alt="First slide">
            <div class="carousel-caption d-none d-md-block">
-               <h1 class="display-5 text-dark"> Guest can eat and drink within their own private room in the hotel</h1>
+               <h1 class="display-5" style="color:black; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(2px); padding: 20px;"> Guest can eat and drink within their own private room in the hotel</h1>
                <p class="text-dark">Offer coupons and discounts to local attractions...</p>
              </div>
          </div>
            <div class="carousel-item ">
-           <img class="d-block w-100" src="assets/picture/cesourel/lighting.jpg" alt="First slide">
+           <img class="d-block w-100 h-100" src="assets/picture/cesourel/IMG_93127.png" alt="First slide">
            <div class="carousel-caption d-none d-md-block">
-               <h1 class="display-5">The Best lighting Effects </h1>
+               <h1 class="display-5" style="color:black; background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(2px); padding: 20px;">The Best lighting Effects </h1>
                <p>The quality of the overall lighting scheme and its effect on mood 
                  is often dependent on the relationship between the key and fill lights...</p>
              </div>
@@ -130,7 +130,7 @@
                     <div class="card text-center border-0 h-100" style="border-radius:20px;">
                         <img src="assets/picture/common/summing.jpg" class="card-img-top" alt="City Getaway" style="height:200px;border-radius:0px 20px;">
                         <div class="card-body">
-                            <h3 class="card-title">CITY GETAWAY</h3>
+                            <h3 class="card-title" style="color:rgb(204, 154, 72);">CITY GETAWAY</h3>
                             <p class="card-text">Discover exquisite weekend getaways in the comfort of your own city. Enjoy breakfast, Wi-Fi, happy hours, savings on dining & spa, and more.</p>
                         </div>
                     </div>
@@ -141,7 +141,7 @@
                     <div class="card text-center border-0 h-100" style="border-radius:20px;">
                         <img src="assets/picture/common/accomadation.jpg" class="card-img-top" alt="Accommodation" style="height:200px;border-radius:0px 20px;">
                         <div class="card-body">
-                            <h3 class="card-title">ACCOMMODATION</h3>
+                            <h3 class="card-title" style="color:rgb(204, 154, 72);">ACCOMMODATION</h3>
                             <p class="card-text">With 506 rooms, 78 luxuriously appointed service apartments & 16 palatial suites, epitomizing Indian grace and style.</p>
                         </div>
                     </div>
@@ -152,7 +152,7 @@
                     <div class="card text-center border-0 h-100" style="border-radius:20px;">
                         <img src="assets/picture/common/well.jpg" class="card-img-top" alt="Dining" style="height:200px;border-radius:0px 20px;">
                         <div class="card-body">
-                            <h3 class="card-title">DINING</h3>
+                            <h3 class="card-title" style="color:rgb(204, 154, 72);">DINING</h3>
                             <p class="card-text">Ten distinct dining destinations featuring Indian & international cuisine, along with some of the world's most well-appreciated and prized beverages.</p>
                         </div>
                     </div>
@@ -168,7 +168,7 @@
                             <div class="card text-center border-0 h-100" style="border-radius:20px;">
                                 <img src="assets/picture/common/dining.jpg" class="card-img-top" alt="Wellness" style="height:200px;border-radius:0px 20px;">
                                 <div class="card-body">
-                                    <h3 class="card-title">WELLNESS</h3>
+                                    <h3 class="card-title" style="color:rgb(204, 154, 72);">WELLNESS</h3>
                                     <p class="card-text">Embodying our commitment to holistic wellbeing, ITC Grand Chola offers facilities that provide healthier options for a better stay.</p>
                                 </div>
                             </div>
@@ -179,7 +179,7 @@
                             <div class="card text-center border-0 h-100" style="border-radius:20px;">
                                 <img src="assets/picture/common/suits.jpg" class="card-img-top" alt="Short Break" style="height:200px;border-radius:0px 20px;">
                                 <div class="card-body">
-                                    <h3 class="card-title">SHORT BREAK</h3>
+                                    <h3 class="card-title" style="color:rgb(204, 154, 72);">SHORT BREAK</h3>
                                     <p class="card-text">Capture a lifetime of great memories. Includes Wi-Fi, Breakfast, and more.</p>
                                 </div>
                             </div>
@@ -190,7 +190,7 @@
                             <div class="card text-center border-0 h-100" style="border-radius:20px;">
                                 <img src="assets/picture/common/away.jpg" class="card-img-top" alt="Suite Sojourns" style="height:200px;border-radius:0px 20px;">
                                 <div class="card-body">
-                                    <h3 class="card-title">SUITE SOJOURNS</h3>
+                                    <h3 class="card-title" style="color:rgb(204, 154, 72);">SUITE SOJOURNS</h3>
                                     <p class="card-text">Exceptional value for a superlative suite experience with airport transfers, Wi-Fi, breakfast, and more.</p>
                                 </div>
                             </div>
@@ -213,7 +213,7 @@
     <section class="white-section" id="feature">
     <div class="row featurette m-5">
           <div class="col-md-7 container">
-            <h1 class="featurette-heading display-5">Managing Hotel Facility. <span class="text-muted lead">Space Usage Plan</span></h1>
+            <h1 class="featurette-heading display-5" style="color:rgb(204, 154, 72);">Managing Hotel Facility. <span class="text-muted lead">Space Usage Plan</span></h1>
             <p class="lead">Management of a hotel facility is another important aspect of facility planning that facility planning firms, such as HPG Consulting, handle on a regular basis. The main objective is to ensure seamless coordination among various hotel processes, and business continuity and sustainability. It takes into account hotel space, infrastructure, personnel,
              and equipment and helps ensure they comply with the requirements of the business.</p>
           </div>
@@ -261,7 +261,7 @@
           <img class="card-img-top"
             src="assets/picture/common/away.jpg" alt="Card image cap" height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Suite Sojourns</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Suite Sojourns</h4>
             <p class="card-text">Exceptional value for a superlative experience with Wi-Fi, breakfast and more.</p>
             
           </div>
@@ -273,7 +273,7 @@
           <img class="card-img-top"
             src="assets/picture/common/suits.jpg" alt="Card image cap" height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Short Break</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Short Break</h4>
             <p class="card-text">Capture a lifetime of great memories. 
               Includes Wi-Fi, Breakfast and more</p>
             
@@ -286,7 +286,7 @@
           <img class="card-img-top"
             src="assets/picture/common/dining.jpg" alt="Card image cap" height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Wellness</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Wellness</h4>
             <p class="card-text">Capture a lifetime of great memories.
                Includes Wi-Fi, Breakfast and more</p>
             
@@ -299,7 +299,7 @@
           <img class="card-img-top"
             src="assets/picture/common/accomadation.jpg" alt="Card image cap" height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Accommodation</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Accommodation</h4>
             <p class="card-text"> Apartments which
                         are the epitome of Indian grace and style</p>
             
@@ -318,7 +318,7 @@
           <img class="card-img-top"
             src="https://mdbootstrap.com/img/Photos/Horizontal/City/4-col/img%20(60).jpg" alt="Card image cap"  height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">City Gateway</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">City Gateway</h4>
             <p class="card-text">Discover exquisite weekend getaways in the comfort of your own city. Enjoy breakfast,
                        savings on dining & spa, and more</p>
             
@@ -331,7 +331,7 @@
           <img class="card-img-top"
             src="assets/picture/common/events.jpeg" alt="Card image cap"  height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Conference</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Conference</h4>
             <p class="card-text">Ten distinct dining destinations featuring Indian & international 
               cuisine along with well appreciated and prized beverages</p>
             
@@ -344,7 +344,7 @@
           <img class="card-img-top"
             src="assets/picture/common/wedding.jpg" alt="Card image cap" height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Wedding</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Wedding</h4>
             <p class="card-text">Dream up a traditional Indian wedding and turn it into
                an event extraordinaire. Encapsulate the memorable moments into reality</p>
             
@@ -357,7 +357,7 @@
           <img class="card-img-top"
             src="assets/picture/common/meeting.jpeg" alt="Card image cap" height="180" width="50">
           <div class="card-body">
-            <h4 class="card-title">Meeting</h4>
+            <h4 class="card-title" style="color:rgb(204, 154, 72);">Meeting</h4>
             <p class="card-text">The Killi, Kaveri and Tanjore meeting rooms are the perfect combination
                of space and audio visual equipments
             </p>
@@ -384,7 +384,7 @@
 		<div class="col-md-8 mx-auto">
 		<div class="message"></div>
 			<div class="contact-form">
-				<h1>Contact Us</h1>
+				<h1 style="color:rgb(204, 154, 72);">Contact Us</h1>
 				<p class="hint-text">We'd love to hear from you, please drop us a line if you've any query.</p>
 				<form id="contact-form" action="functions.php" method="post" autocomplete="off">
 					<div class="row">

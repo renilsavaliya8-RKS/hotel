@@ -2,7 +2,7 @@
 
         <section class="container p-5">
                 <div class="intro">
-                <h2 class="text-center p-4">Meetings & Events</h2>
+                <h2 class="text-center p-4" style="color:rgb(204, 154, 72);">Meetings & Events</h2>
                 <p class="text-center">Ek Dantay Hotel offers the most sophisticated spaces for hosting meetings, conferences, 
                     conventions, symposiums, banquets and performances with state of the art facilities and amenities. 
                     In fact, the facilities available at pasific, which include meeting rooms, banquet halls and conference rooms, 

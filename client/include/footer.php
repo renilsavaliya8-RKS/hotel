@@ -45,7 +45,7 @@
           <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
             <!-- Content -->
             <h6 class="text-uppercase fw-bold mb-4">
-              <i class="fas fa-gem me-3"></i> Hotel Elite
+              <i class="fas fa-gem me-3"></i> Hotel Ek Dantay
             </h6>
             <p>
                 Whether you book a hotel online, on the phone, or through a travel agent, it should be a simple process.

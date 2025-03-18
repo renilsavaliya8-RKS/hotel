@@ -73,7 +73,7 @@ if(!isset($_SESSION['loggedUserId'])) {
             <input type="hidden" id="eventBookingId" name="eventBookingId">
 
       <div class="modal-footer">
-          <button type="submit" class="btn btn-primary">Pay</button>
+          <button type="submit" class="btn btn-primary" name="eventPaymentType">Pay</button>
           <button class="btn btn-secondary" data-dismiss="modal">Close</button>
       </div>
           </form>

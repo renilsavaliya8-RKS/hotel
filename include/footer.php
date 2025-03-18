@@ -132,6 +132,36 @@
 <script  src="assets/js/index.js"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- <script>
+    fetch('https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css') // Replace with your actual API URL
+    .then(response => response.json())
+    .then(data => {
+        document.body.style.backgroundColor = ; // Assuming API returns { "color": "#ff5733" }
+    })
+    .catch(error => console.error('Error fetching color:', error));
+</script> -->
+
+<script>
+    function updateColor(newColor) {
+        fetch('https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css', {  // Replace with actual API URL
+            method: 'POST',  
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ color: newColor }) // Send new color in JSON format
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log('Color updated:', data);
+        })
+        .catch(error => console.error('Error updating color:', error));
+    }
+
+    // Example usage: Change color to #cc9a48
+    updateColor("#cc9a48");
+</script>
+
+
 
 
      </body>

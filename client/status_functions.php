@@ -41,6 +41,48 @@ include '../include/dbConnect.php'; // Include your database connection file
 
 $response = array(); // Initialize response array
 
+
+// -------------------------------------- Event Action ------------------------------------------
+
+//set paid for Event Booking
+
+if(isset($_POST['eventPaymentType'])){
+    $bookingID = $_POST['eventBookingId'];
+    $Type = $_POST['eventPaymentType'];
+    $query_updateStatus = "UPDATE event_booking SET Status='Paid' where BookingId= '$bookingID'";
+
+    echo '<script>window.location.reload();</script>';
+    // Room Id -> to set Available
+    $query_fetchRoomId = "SELECT * from event_booking where BookingId= $bookingID ";
+    $result = mysqli_query($con,$query_fetchRoomId);
+    $row = mysqli_fetch_assoc($result);
+
+    $query_insert = "INSERT INTO event_payment(BookingId,PaymentType,PaymentDate,Amount) values('$bookingID','$Type',CURDATE(),".$row['Amount'].")";
+    $sendData = array();
+    if( (mysqli_query($con,$query_updateStatus)) && (mysqli_query($con,$query_insert)) ){
+        $message = "Payment Successful!";
+        $sendData = array(
+            "msg"=>$message,
+            "error"=>""
+        );
+
+        
+       
+    }else{
+        $error = "Oh no ! Your Payment is Failed , Try After sometimes";
+        $sendData = array(
+            "msg"=>"",
+            "error"=>$error
+        );
+
+        header("Refresh:0");
+      
+    }
+
+    echo json_encode($sendData);
+}
+
+
 // Check if BookingId is received via POST request
 if (isset($_POST['BookingId'])) {
     $bookingID = $_POST['BookingId'];
@@ -96,41 +138,6 @@ echo json_encode($response);
 exit;
 
 
-// -------------------------------------- Event Action ------------------------------------------
-
-//set paid for Event Booking
-
-if(isset($_POST['eventPaymentType'])){
-    $bookingID = $_POST['eventBookingId'];
-    $Type = $_POST['eventPaymentType'];
-    $query_updateStatus = "UPDATE event_booking SET Status='Paid' where BookingId= '$bookingID'";
-
-    // Room Id -> to set Available
-    $query_fetchRoomId = "SELECT * from event_booking where BookingId= $bookingID ";
-    $result = mysqli_query($con,$query_fetchRoomId);
-    $row = mysqli_fetch_assoc($result);
-
-    $query_insert = "INSERT INTO event_payment(BookingId,PaymentType,PaymentDate,Amount) values('$bookingID','$Type',CURDATE(),".$row['Amount'].")";
-    
-    $sendData = array();
-    if( (mysqli_query($con,$query_updateStatus)) && (mysqli_query($con,$query_insert)) ){
-        $message = "Payment Successful!";
-        $sendData = array(
-            "msg"=>$message,
-            "error"=>""
-        );
-       
-    }else{
-        $error = "Oh no ! Your Payment is Failed , Try After sometimes";
-        $sendData = array(
-            "msg"=>"",
-            "error"=>$error
-        );
-      
-    }
-
-    echo json_encode($sendData);
-}
 
 
 // cancel the event booking from client side

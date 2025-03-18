@@ -134,7 +134,7 @@
             <div class="card-content">
                 <div class="card-body about-founder p-0">
                     <div class="profile"> <img src="assets/picture/meet.jpg"> </div>
-                    <div class="card-title"> Meet<br /> <span style="font-size: 1em;">CEO of Lokmanya College</span></div>
+                    <div class="card-title"> Meet<br /> <span style="font-size: 1em;">CEO of M & M PVT LTD.</span></div>
                     <div class="card-subtitle">
                         <p> <small class="text-muted"> I really enjoyed working with them, they are Group of Professionals and they know what they're Doing </small> </p>
                     </div>
@@ -145,7 +145,7 @@
             <div class="card-content">
                 <div class="card-body about-founder p-0">
                     <div class="profile"> <img src="assets/picture/mahiman.jpg"> </div>
-                    <div class="card-title"> Mahiman<br /> <span style="font-size: 1em;">CO FOUNDER of Lokmanya College</span> </div>
+                    <div class="card-title"> Mahiman<br /> <span style="font-size: 1em;">CO FOUNDER of M & M PVT LTD.</span> </div>
                     <div class="card-subtitle">
                         <p> <small class="text-muted"> I always wanted cool videos of my concerts never knew whom to talk to but they are amazing! </small> </p>
                     </div>

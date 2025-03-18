@@ -43,7 +43,7 @@ if(isset($_SESSION['loggedUserId'])) {
   if(isset($user_details['FirstName'])){
   ?>
    <!-- navbar two (when user log in)  -->
-   <nav id="navbar_top" class="navbar navbar-expand-lg navbar-dark bg-dark" style="background-color:#cc9a48!important;" >
+   <nav id="navbar_top" class="navbar navbar-expand-lg navbar-dark" style="background-color: #cc9a48!important;" >
     <div class="container">
       <a class="navbar-brand " href="#"> <i class="fas fa-gem me-4"></i><?php echo $general_setting['Name'] ?></a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
@@ -107,7 +107,7 @@ if(isset($_SESSION['loggedUserId'])) {
   
     <!-- Navigation -->
  
-<nav id="navbar_top" class="navbar navbar-expand-lg navbar-dark bg-dark" >
+<nav id="navbar_top" class="navbar navbar-expand-lg navbar-dark" style="background-color: #cc9a48!important;" >
     <div class="container">
       <a class="navbar-brand " href="#"> <i class="fas fa-gem me-4"></i><?php echo $general_setting['Name'] ?></a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">

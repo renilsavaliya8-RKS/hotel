@@ -12,7 +12,7 @@ function generatePDF($result, $isRoomBooking = true) {
     $pdf->AddPage();
 
     // Add blue background for the header
-    $pdf->SetFillColor(5, 217, 255);
+    $pdf->SetFillColor(204, 154, 72); 
     $pdf->Rect(0, 0, 210, 40, 'F');
 
     // Add hotel logo

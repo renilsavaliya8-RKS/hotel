@@ -13,7 +13,7 @@
                     $images = glob($dirname."*.*");
 
                     foreach($images as $image) {
-                        echo ' <div class="col-sm-6 col-md-4 col-lg-3 item"><a href="'.$image.'" data-lightbox="photos"><img class="img-fluid gallery-images img-thumbnail" src="'.$image.'"></a></div>';
+                        echo ' <div class="col-sm-6 col-md-4 col-lg-3  item"><a href="'.$image.'" data-lightbox="photos"><img class="img-fluid gallery-images img-thumbnail" src="'.$image.'"></a></div>';
                     }
                     
 

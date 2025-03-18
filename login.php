@@ -59,12 +59,12 @@
         </div>
  
 		<div class="or-seperator"><i>or</i></div>
-        <p class="text-center">Login with your social media account</p>
+        <!-- <p class="text-center">Login with your social media account</p>
         <div class="text-center social-btn">
             <a href="#" class="btn btn-secondary"><i class="fa fa-facebook"></i>&nbsp; Facebook</a>
             <a href="#" class="btn btn-info"><i class="fa fa-twitter"></i>&nbsp; Twitter</a>
 			<a href="#" class="btn btn-danger"><i class="fa fa-google"></i>&nbsp; Google</a>
-        </div>
+        </div> -->
     </form>
     <p class="text-center text-muted small">Don't have an account? <a href="signup.php">Sign up here!</a></p>
 </div>

@@ -127,7 +127,7 @@
                 
                 <!-- CITY GETAWAY CARD -->
                 <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
-                    <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                    <div class="card text-center border-0 " style="border-radius:20px;">
                         <img src="assets/picture/common/summing.jpg" class="card-img-top" alt="City Getaway" style="height:200px;border-radius:0px 20px;">
                         <div class="card-body">
                             <h3 class="card-title" style="color:rgb(204, 154, 72);">CITY GETAWAY</h3>
@@ -149,7 +149,7 @@
 
                 <!-- DINING CARD -->
                 <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
-                    <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                    <div class="card text-center border-0 " style="border-radius:20px;">
                         <img src="assets/picture/common/well.jpg" class="card-img-top" alt="Dining" style="height:200px;border-radius:0px 20px;">
                         <div class="card-body">
                             <h3 class="card-title" style="color:rgb(204, 154, 72);">DINING</h3>
@@ -165,7 +165,7 @@
                         
                         <!-- WELLNESS CARD -->
                         <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
-                            <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                            <div class="card text-center border-0 " style="border-radius:20px;">
                                 <img src="assets/picture/common/dining.jpg" class="card-img-top" alt="Wellness" style="height:200px;border-radius:0px 20px;">
                                 <div class="card-body">
                                     <h3 class="card-title" style="color:rgb(204, 154, 72);">WELLNESS</h3>
@@ -187,7 +187,7 @@
 
                         <!-- SUITE SOJOURNS CARD -->
                         <div class="col-xs-12 col-sm-6 col-md-4 mt-4">
-                            <div class="card text-center border-0 h-100" style="border-radius:20px;">
+                            <div class="card text-center border-0 " style="border-radius:20px;">
                                 <img src="assets/picture/common/away.jpg" class="card-img-top" alt="Suite Sojourns" style="height:200px;border-radius:0px 20px;">
                                 <div class="card-body">
                                     <h3 class="card-title" style="color:rgb(204, 154, 72);">SUITE SOJOURNS</h3>
@@ -210,169 +210,139 @@
 
 
    
-    <section class="white-section" id="feature">
-    <div class="row featurette m-5">
+    <section class="white-section  container" id="feature">
+    <div class="row featurette my-5">
           <div class="col-md-7 container">
-            <h1 class="featurette-heading display-5" style="color:rgb(204, 154, 72);">Managing Hotel Facility. <span class="text-muted lead">Space Usage Plan</span></h1>
+            <h1 class="featurette-heading display-5" style="color:rgb(204, 154, 72);">Managing Hotel Facility.<br> <span class="text-muted lead">Space Usage Plan</span></h1>
             <p class="lead">Management of a hotel facility is another important aspect of facility planning that facility planning firms, such as HPG Consulting, handle on a regular basis. The main objective is to ensure seamless coordination among various hotel processes, and business continuity and sustainability. It takes into account hotel space, infrastructure, personnel,
              and equipment and helps ensure they comply with the requirements of the business.</p>
           </div>
           <div class="col-md-5 ">
-            <img class="featurette-image img-fluid mx-auto" data-src="holder.js/500x500/auto" alt="500x500" style="width: 500px; height: 400px;" src="assets/picture/service/space.jpg" data-holder-rendered="true">
+            <img class="featurette-image img-fluid mx-auto" data-src="holder.js/500x500/auto" alt="500x500" style="width: 500px; height: 400px;border-radius:15px;" src="assets/picture/service/space.jpg" data-holder-rendered="true">
           </div>
         </div>
 </section>
 
+
 <!-- Testimonials -->
   
 
-<section class="colored-section pt-3" id="testiminoal-rooms">
+<section class="colored-section pt-3 bg-transparent" id="testiminoal-rooms">
 
 <div class=" my-4">
 
-<!--Carousel Wrapper-->
-<div id="multi-item-example" class="carousel slide carousel-multi-item" data-ride="carousel">
+<div class="container">
 
-  <!--Controls-->
-  <div class="controls-top d-flex justify-content-center">
-    <a class="btn-floating" href="#multi-item-example" data-slide="prev"><i class="fas fa-chevron-left"></i></a>
-    <a class="btn-floating ml-5" href="#multi-item-example" data-slide="next"><i
-        class="fas fa-chevron-right"></i></a>
-  </div>
-  <!--/.Controls-->
+  <h3>About us</h3>
 
-  <!--Indicators-->
-  <ol class="carousel-indicators">
-    <li data-target="#multi-item-example" data-slide-to="0" class="active"></li>
-    <li data-target="#multi-item-example" data-slide-to="1"></li>
-    
-  </ol>
-  <!--/.Indicators-->
 
-  <!--Slides-->
-  <br>
-  <div class="carousel-inner" role="listbox">
+  <!--Carousel Wrapper-->
+  <div id="multi-item-example" class="carousel slide carousel-multi-item" data-ride="carousel">
 
-    <!--First slide-->
-    <div class="carousel-item active">
 
-      <div class="col-md-3" style="float:left">
-       <div class="card mb-2 ">
-          <img class="card-img-top"
-            src="assets/picture/common/away.jpg" alt="Card image cap" height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Suite Sojourns</h4>
-            <p class="card-text">Exceptional value for a superlative experience with Wi-Fi, breakfast and more.</p>
-            
-          </div>
-        </div>
-      </div>
 
-      <div class="col-md-3" style="float:left">
-        <div class="card mb-2">
-          <img class="card-img-top"
-            src="assets/picture/common/suits.jpg" alt="Card image cap" height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Short Break</h4>
-            <p class="card-text">Capture a lifetime of great memories. 
-              Includes Wi-Fi, Breakfast and more</p>
-            
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3" style="float:left">
-        <div class="card mb-2">
-          <img class="card-img-top"
-            src="assets/picture/common/dining.jpg" alt="Card image cap" height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Wellness</h4>
-            <p class="card-text">Capture a lifetime of great memories.
-               Includes Wi-Fi, Breakfast and more</p>
-            
-          </div>
-        </div>
-      </div>
+    <!--Indicators-->
+    <ol class="carousel-indicators">
+      <li data-target="#multi-item-example" data-slide-to="0" class="active"></li>
+      <li data-target="#multi-item-example" data-slide-to="1"></li>
       
-       <div class="col-md-3" style="float:left">
-       <div class="card mb-2">
-          <img class="card-img-top"
-            src="assets/picture/common/accomadation.jpg" alt="Card image cap" height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Accommodation</h4>
-            <p class="card-text"> Apartments which
-                        are the epitome of Indian grace and style</p>
-            
+    </ol>
+    <!--/.Indicators-->
+
+    <!--Slides-->
+    <br>
+
+    <div class="carousel-inner" role="listbox">
+
+      <!-- First slide -->
+      <div class="carousel-item active h-auto mb-2">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card border-0" style="border-radius: 8px;">
+              <img class="card-img-top" src="assets/picture/common/away.jpg" alt="Card image cap">
+              <div class="card-body">
+                <h4 class="card-title text-warning">Suite Sojourns</h4>
+                <p class="card-text">Exceptional value for a superlative experience with Wi-Fi, breakfast and more.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card border-0" style="border-radius: 8px;">
+              <img class="card-img-top" src="assets/picture/common/suits.jpg" alt="Card image cap">
+              <div class="card-body">
+                <h4 class="card-title text-warning">Short Break</h4>
+                <p class="card-text">Capture a lifetime of great memories. Includes Wi-Fi, Breakfast and more.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card border-0" style="border-radius: 8px;">
+              <img class="card-img-top" src="assets/picture/common/dining.jpg" alt="Card image cap">
+              <div class="card-body">
+                <h4 class="card-title text-warning">Wellness</h4>
+                <p class="card-text">Capture a lifetime of great memories. Includes Wi-Fi, Breakfast and more.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
+      <!-- /.First slide -->
+
+      <!-- Second slide -->
+      <div class="carousel-item h-auto mb-2">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card border-0" style="border-radius: 8px;">
+              <img class="card-img-top" src="https://mdbootstrap.com/img/Photos/Horizontal/City/4-col/img%20(60).jpg" alt="Card image cap">
+              <div class="card-body">
+                <h4 class="card-title text-warning">City Gateway</h4>
+                <p class="card-text">Discover exquisite weekend getaways in the comfort of your own city.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card border-0" style="border-radius: 8px;">
+              <img class="card-img-top" src="assets/picture/common/accomadation.jpg" alt="Card image cap">
+              <div class="card-body">
+                <h4 class="card-title text-warning">Accommodation</h4>
+                <p class="card-text">Apartments which are the epitome of Indian grace and style.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card border-0" style="border-radius: 8px;">
+              <img class="card-img-top" src="assets/picture/common/wedding.jpg" alt="Card image cap">
+              <div class="card-body">
+                <h4 class="card-title text-warning">Wedding</h4>
+                <p class="card-text">Dream up a traditional Indian wedding and turn it into an event extraordinaire.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /.Second slide -->
 
     </div>
-    <!--/.First slide-->
 
-    <!--Second slide-->
-    <div class="carousel-item">
+    <style>
 
-      <div class="col-md-3" style="float:left">
-        <div class="card mb-2">
-          <img class="card-img-top"
-            src="https://mdbootstrap.com/img/Photos/Horizontal/City/4-col/img%20(60).jpg" alt="Card image cap"  height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">City Gateway</h4>
-            <p class="card-text">Discover exquisite weekend getaways in the comfort of your own city. Enjoy breakfast,
-                       savings on dining & spa, and more</p>
-            
-          </div>
-        </div>
+    </style>
+
+
+      <!--Controls-->
+      <div class="controls-top d-flex justify-content-end mr-5 mb-5 pb-5">
+        <a class="btn-floating" href="#multi-item-example" data-slide="prev"><i class="fas fa-chevron-left"></i></a>
+        <a class="btn-floating ml-5" href="#multi-item-example" data-slide="next"><i
+            class="fas fa-chevron-right"></i></a>
       </div>
-
-      <div class="col-md-3" style="float:left">
-        <div class="card mb-2">
-          <img class="card-img-top"
-            src="assets/picture/common/events.jpeg" alt="Card image cap"  height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Conference</h4>
-            <p class="card-text">Ten distinct dining destinations featuring Indian & international 
-              cuisine along with well appreciated and prized beverages</p>
-            
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3" style="float:left">
-        <div class="card mb-2">
-          <img class="card-img-top"
-            src="assets/picture/common/wedding.jpg" alt="Card image cap" height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Wedding</h4>
-            <p class="card-text">Dream up a traditional Indian wedding and turn it into
-               an event extraordinaire. Encapsulate the memorable moments into reality</p>
-            
-          </div>
-        </div>
-      </div>
-      
-      <div class="col-md-3" style="float:left">
-        <div class="card mb-2">
-          <img class="card-img-top"
-            src="assets/picture/common/meeting.jpeg" alt="Card image cap" height="180" width="50">
-          <div class="card-body">
-            <h4 class="card-title" style="color:rgb(204, 154, 72);">Meeting</h4>
-            <p class="card-text">The Killi, Kaveri and Tanjore meeting rooms are the perfect combination
-               of space and audio visual equipments
-            </p>
-            
-          </div>
-        </div>
-      </div>
-
-    </div>
-    <!--/.Second slide-->
-
-   
+    <!--/.Controls-->
+    <!--/.Slides-->
 
   </div>
-  <!--/.Slides-->
 
 </div>
 <!--/.Carousel Wrapper-->

@@ -65,7 +65,7 @@ include('include/functions.php');
                             $error ="Error in Registration ...! Try after sometime";
                             error("signup.php",$error);
                         }else{
-                            header("Location:index.php");
+                            header("Location:login.php");
                         }
                     }
                     else{

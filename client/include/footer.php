@@ -1,6 +1,6 @@
 <section id="footer">
         <!-- Footer -->
-<footer class="text-center text-lg-start bg-dark text-white">
+<footer class="text-center text-lg-start text-white" style="background-color: rgb(204, 154, 72) !important;">
     <!-- Section: Social media -->
     <section
       class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom"

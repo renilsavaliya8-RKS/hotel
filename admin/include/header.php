@@ -23,6 +23,9 @@ include('../include/general.php');
 
 		<!-- Jquery data tables pagination  -->
 		<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css"/>
+		<!-- Add this in <head> if not already included -->
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
 		<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/bs4-4.6.0/jq-3.6.0/dt-1.11.2/datatables.min.css"/>
 		<script type="text/javascript" src="https://cdn.datatables.net/v/bs4-4.6.0/jq-3.6.0/dt-1.11.2/datatables.min.js"></script>
 		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
@@ -36,7 +39,9 @@ include('../include/general.php');
 
 		<nav id="sidebar" class="navbar-dark"  style="background-color: #cc9a48!important;">
 			<div class="custom-menu">
-					<button type="button" id="sidebarCollapse" class="btn btn-dark">
+					<button type="button" id="sidebarCollapse" class="btn btn-dark" style="color: #cc9a48;
+								background-color: #fff;
+								border-color: #fff;">
 	          <i class="fa fa-bars"></i>
 	          <span class="sr-only">Toggle Menu</span>
 	        </button>

@@ -135,6 +135,34 @@
 
 <script src="//cdnjs.cloudflare.com/ajax/libs/timepicker/1.3.5/jquery.timepicker.min.js"></script>
 
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const paymentType = document.getElementById('paymentType');
+    const netBankingFields = document.getElementById('netBankingFields');
+    const cardFields = document.getElementById('cardFields');
+
+    paymentType.addEventListener('change', function () {
+      const selected = this.value;
+
+      // Hide all optional sections first
+      netBankingFields.classList.add('d-none');
+      cardFields.classList.add('d-none');
+
+      // Show based on selection
+      if (selected === 'Net Banking') {
+        netBankingFields.classList.remove('d-none');
+      } else if (selected === 'Credit Card' || selected === 'Debit Card') {
+        cardFields.classList.remove('d-none');
+      }
+    });
+
+    // Trigger once on load in case user previously selected an option
+    paymentType.dispatchEvent(new Event('change'));
+  });
+</script>
+
+
+
      </body>
 </html>
 

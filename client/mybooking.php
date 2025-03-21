@@ -11,7 +11,7 @@ if(!isset($_SESSION['loggedUserId'])) {
    
     
 <!-- Room Payment Modal -->
-
+<!-- 
 <div class="modal" id="paymentModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog" role="document">
     <div class="modal-content">
@@ -22,9 +22,9 @@ if(!isset($_SESSION['loggedUserId'])) {
         </button>
       </div>
       <div class="modal-body">
-          <form id="model-payment" action="status_functions.php" method="POST">
+          <form id="model-payment" action="status_functions.php" method="POST"> -->
                   <!-- for getting the id when the form is submitted  -->
-            <label for="paymentType">Choose payment method</label>
+            <!-- <label for="paymentType">Choose payment method</label>
             <select name="paymentType" id="paymentType" class="form-control custom-select bg-white border-md filter" required>
     
                 <option value="Cash">Cash</option>
@@ -44,13 +44,73 @@ if(!isset($_SESSION['loggedUserId'])) {
       
     </div>
   </div>
+</div> -->
+
+<div class="modal" id="paymentModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+    
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Make Payment</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      
+      <div class="modal-body">
+        <form id="model-payment" action="status_functions.php" method="POST">
+          <label for="paymentType">Choose payment method</label>
+          <select name="paymentType" id="paymentType" class="form-control custom-select bg-white border-md filter" required>
+            <!-- <option value="Cash">Cash</option> -->
+            <option value="Net Banking">Net Banking</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Debit Card">Debit Card</option>
+          </select>
+
+          <input type="hidden" id="bookingId" name="bookingId">
+
+          <!-- Net Banking Fields -->
+          <div id="netBankingFields" class="mt-3 d-none">
+            <label for="bankName">Bank Name</label>
+            <input type="text" class="form-control" id="bankName" name="bankName">
+            
+            <label for="netBankingId">Net Banking ID</label>
+            <input type="text" class="form-control" id="netBankingId" name="netBankingId">
+          </div>
+
+          <!-- Credit/Debit Card Fields -->
+          <div id="cardFields" class="mt-3 d-none">
+            <label for="cardNumber">Card Number</label>
+            <input type="text" class="form-control" id="cardNumber" name="cardNumber" maxlength="16">
+
+            <label for="cardHolder">Card Holder Name</label>
+            <input type="text" class="form-control" id="cardHolder" name="cardHolder">
+
+            <label for="expiry">Expiry Date</label>
+            <input type="month" class="form-control" id="expiry" name="expiry">
+
+            <label for="cvv">CVV</label>
+            <input type="password" class="form-control" id="cvv" name="cvv" maxlength="4">
+          </div>
+
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary">Pay</button>
+            <button class="btn btn-secondary" data-dismiss="modal">Close</button>
+          </div>
+        </form>
+      </div>
+      
+    </div>
+  </div>
 </div>
+
+
 
 <!-- End of room payment modal  -->
 
 <!-- Event Payment Modal -->
 
-<div class="modal" id="eventPaymentModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+<!-- <div class="modal" id="eventPaymentModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
   <div class="modal-dialog" role="document">
     <div class="modal-content">
       <div class="modal-header">
@@ -60,9 +120,9 @@ if(!isset($_SESSION['loggedUserId'])) {
         </button>
       </div>
       <div class="modal-body">
-          <form id="event-modal-payment" action="status_functions.php" method="POST">
+          <form id="event-modal-payment" action="status_functions.php" method="POST"> -->
                   <!-- for getting the id when the form is submitted  -->
-            <label for="eventPaymentType">Choose payment method</label>
+            <!-- <label for="eventPaymentType">Choose payment method</label>
             <select name="eventPaymentType" id="eventPaymentType" class="form-control custom-select bg-white border-md filter" required>
     
                 <option value="Cash">Cash</option>
@@ -82,7 +142,68 @@ if(!isset($_SESSION['loggedUserId'])) {
       
     </div>
   </div>
+</div> -->
+
+
+<div class="modal" id="paymentModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+    
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Make Payment</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      
+      <div class="modal-body">
+        <form id="model-payment" action="status_functions.php" method="POST">
+          <label for="paymentType">Choose payment method</label>
+          <select name="paymentType" id="paymentType" class="form-control custom-select bg-white border-md filter" required>
+            <!-- <option value="Cash">Cash</option> -->
+            <option value="Net Banking">Net Banking</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Debit Card">Debit Card</option>
+          </select>
+
+          <!-- <input type="hidden" id="bookingId" name="bookingId"> -->
+          <input type="hidden" id="eventBookingId" name="eventBookingId">
+
+          <!-- Net Banking Fields -->
+          <div id="netBankingFields" class="mt-3 d-none">
+            <label for="bankName">Bank Name</label>
+            <input type="text" class="form-control" id="bankName" name="bankName">
+            
+            <label for="netBankingId">Net Banking ID</label>
+            <input type="text" class="form-control" id="netBankingId" name="netBankingId">
+          </div>
+
+          <!-- Credit/Debit Card Fields -->
+          <div id="cardFields" class="mt-3 d-none">
+            <label for="cardNumber">Card Number</label>
+            <input type="text" class="form-control" id="cardNumber" name="cardNumber" maxlength="16">
+
+            <label for="cardHolder">Card Holder Name</label>
+            <input type="text" class="form-control" id="cardHolder" name="cardHolder">
+
+            <label for="expiry">Expiry Date</label>
+            <input type="month" class="form-control" id="expiry" name="expiry">
+
+            <label for="cvv">CVV</label>
+            <input type="password" class="form-control" id="cvv" name="cvv" maxlength="4">
+          </div>
+
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary">Pay</button>
+            <button class="btn btn-secondary" data-dismiss="modal">Close</button>
+          </div>
+        </form>
+      </div>
+      
+    </div>
+  </div>
 </div>
+
 
 <!-- End of Event payment modal  -->
     <div class="container">

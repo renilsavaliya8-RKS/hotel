@@ -37,9 +37,9 @@ include('../include/general.php');
 	<div class="wrapper d-flex align-items-stretch">
 
 
-		<nav id="sidebar" class="navbar-dark"  style="background-color: #cc9a48!important;">
+		<nav id="sidebar" class="navbar-dark"  style="background-color: rgb(103 179 231) !important;">
 			<div class="custom-menu">
-					<button type="button" id="sidebarCollapse" class="btn btn-dark" style="color: #cc9a48;
+					<button type="button" id="sidebarCollapse" class="btn btn-dark" style="color: rgb(103 179 231) !important;
 								background-color: #fff;
 								border-color: #fff;">
 	          <i class="fa fa-bars"></i>

@@ -34,6 +34,7 @@ if(isset($_POST['paymentType'])){
     }
 
     echo json_encode($sendData);
+    exit;
 }
 
 header("Content-Type: application/json");
@@ -80,6 +81,7 @@ if(isset($_POST['eventPaymentType'])){
     }
 
     echo json_encode($sendData);
+    exit;
 }
 
 
@@ -114,14 +116,21 @@ if (isset($_POST['BookingId'])) {
             $con->commit();
             $response["success"] = true;
             $response["message"] = "Your booking was cancelled.";
+            echo json_encode($response);
+            exit;
         } else {
             $con->rollback();
             $response["success"] = false;
             $response["message"] = "Oh no! Your action failed. Please try again later.";
+            echo json_encode($response);
+            exit;
         }
     } else {
         $response["success"] = false;
         $response["message"] = "Invalid Booking ID!";
+
+        echo json_encode($response);
+        exit;
     }
 
     // Close prepared statements
@@ -131,11 +140,14 @@ if (isset($_POST['BookingId'])) {
 } else {
     $response["success"] = false;
     $response["message"] = "No Booking ID received!";
+
+    echo json_encode($response);
+    exit;
 }
 
 // Send JSON response
-echo json_encode($response);
-exit;
+// echo json_encode($response);
+// exit;
 
 
 
@@ -172,6 +184,7 @@ if(isset($_POST['eventBookingCancel'])){
     }
     
     echo json_encode($sendData);
+    exit;
 }
 
 ?>

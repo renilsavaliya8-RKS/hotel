@@ -306,9 +306,54 @@ if(isset($_POST['roomBooking'])){
                                                 }
 
                                                 function setCancel(bookingId) {
-                                                    // Perform cancellation action, e.g., send an AJAX request or redirect
-                                                    window.location.href = "mybooking.php";
-                                                }
+                                                // Send request to cancel_booking.php via AJAX
+                                                fetch("status_functions.php", {
+                                                    method: "POST",
+                                                    headers: {
+                                                        "Content-Type": "application/x-www-form-urlencoded"
+                                                    },
+                                                    body: "BookingId=" + bookingId
+                                                })
+                                                .then(response => response.text())
+                                                .then(text => {
+                                                    console.log("Raw Response:", text); // Log raw response
+                                                    try {
+                                                        let data = JSON.parse(text); // Try to parse JSON
+                                                        console.log("Parsed JSON Response:", data); // Log parsed JSON response
+
+                                                        if (data.success) {
+                                                            Swal.fire({
+                                                                title: "Cancelled!",
+                                                                text: data.message,
+                                                                icon: "success"
+                                                            }).then(() => {
+                                                                window.location.href = "mybooking.php";   
+                                                            });
+                                                        } else {
+                                                            Swal.fire({
+                                                                title: "Error!",
+                                                                text: data.message,
+                                                                icon: "error"
+                                                            });
+                                                        }
+                                                    } catch (error) {
+                                                        console.error("JSON Parse Error:", error);
+                                                        Swal.fire({
+                                                            title: "Error!",
+                                                            text: "Invalid server response.",
+                                                            icon: "error"
+                                                        });
+                                                    }
+                                                })
+                                                .catch(error => {
+                                                    console.error("Fetch Error:", error);
+                                                    Swal.fire({
+                                                        title: "Error!",
+                                                        text: "Failed to process your request.",
+                                                        icon: "error"
+                                                    });
+                                                });
+                                            }
                                                 </script>
 
                                         <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
@@ -554,7 +599,7 @@ if(isset($_POST['eventType'])){
 //                                           <li class="widget-49-meeting-item"><span>Phone number : '.$row['Phone_number'].'</span></li>
                                       
                                   
-                                      </ul>';
+                                      //</ul>';
                                     //   if($row['Status']=="Booked"){
                                     //       $eventBooking .=' <div class="time">
                                     //       <a href="#" class="btn btn-primary btn-sm" onclick="setEventPaid(\''.$row["BookingId"].'\')">Pay</a>

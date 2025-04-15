@@ -74,7 +74,7 @@ include('../include/general.php');
                 </li>
 	            </ul>
 	          </li>
-			  <li>
+			  <!-- <li>
 	            <a href="#eventSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Events</a>
 	            <ul class="collapse list-unstyled" id="eventSubmenu">
                 <li class="nav-item">
@@ -87,7 +87,7 @@ include('../include/general.php');
                     <a class="tab" href="eventBooking.php">Event booking</a>
                 </li>
 	            </ul>
-	          </li>
+	          </li> -->
 	        
 	          <li class="nav-item">
               <a href="#paymentSubmenu" data-toggle="collapse" aria-expanded="false" class="dropdown-toggle">Payment</a>
@@ -95,9 +95,9 @@ include('../include/general.php');
 			  <li class="nav-item">
                     <a class="tab" href="roomPayment.php">Room Payment</a>
                 </li>
-                <li class="nav-item">
+                <!-- <li class="nav-item">
                     <a class="tab" href="eventPayment.php">Event Payment</a>
-                </li>
+                </li> -->
                
               </ul>
 	          </li>

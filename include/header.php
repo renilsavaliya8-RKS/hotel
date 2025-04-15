@@ -45,7 +45,7 @@ if(isset($_SESSION['loggedUserId'])) {
    <!-- navbar two (when user log in)  -->
    <nav id="navbar_top" class="navbar navbar-expand-lg navbar-dark" style="background-color: #cc9a48!important;" >
     <div class="container">
-      <a class="navbar-brand " href="#"> <i class="fas fa-gem me-4"></i><?php echo $general_setting['Name'] ?></a>
+      <a class="navbar-brand " href="index.php"> <i class="fas fa-gem me-4"></i><?php echo $general_setting['Name'] ?></a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>

@@ -418,11 +418,11 @@ if(isset($_POST['eventType'])){
                   </ul>  ';   
                     $TypeCard.='<input type="hidden" name="eventTypeId" value="'.$row['EventTypeId'].'" />';   
 
-                   if($countOfRooms['avail_events']==0){
-                    $TypeCard.=' <button class="btn btn-primary d-block px-1 py-2" value="" name="bookEvent" type="submit" disabled>Book</button> ';
-                   }else{
-                    $TypeCard.='<button class="btn btn-primary d-block px-1 py-2" value="" name="bookEvent" type="submit">Book</button>';
-                   }
+                //    if($countOfRooms['avail_events']==0){
+                //     $TypeCard.=' <button class="btn btn-primary d-block px-1 py-2" value="" name="bookEvent" type="submit" disabled>Book</button> ';
+                //    }else{
+                //     $TypeCard.='<button class="btn btn-primary d-block px-1 py-2" value="" name="bookEvent" type="submit">Book</button>';
+                //    }
        
                    
                   
@@ -446,120 +446,125 @@ if(isset($_POST['eventType'])){
 }
 
 // ------------------------------------ My Event Booking -------------------------------------
-if(isset($_POST['eventBooking'])){
+// if(isset($_POST['eventBooking'])){
 
-    $eventBooking='<br><br>';
+//     $eventBooking='<br><br>';
     
-    if(isset($_POST['msg'])){ 
-      $eventBooking.='<div class="alert alert-success" role="alert">' . $_POST["msg"].' </div>';
-    }
-    if (isset($_POST["error"])) {
-      $eventBooking.='<div class="alert alert-danger">' . $_POST["error"] . '</div>';
-    }
-    $eventBooking  .='<div class="row">';
+//     if(isset($_POST['msg'])){ 
+//       $eventBooking.='<div class="alert alert-success" role="alert">' . $_POST["msg"].' </div>';
+//     }
+//     if (isset($_POST["error"])) {
+//       $eventBooking.='<div class="alert alert-danger">' . $_POST["error"] . '</div>';
+//     }
+//     $eventBooking  .='<div class="row">';
     
-    $filter = $_POST['filter'];
-    $userId = $_SESSION['loggedUserId'];
-    switch($filter){
-    case 1:  $selectBooking = "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId' order by em.Date desc"; break;
+//     $filter = $_POST['filter'];
+//     $userId = $_SESSION['loggedUserId'];
+//     switch($filter){
+//     case 1:  $selectBooking = "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId' order by em.Date desc"; break;
 
-    case 2:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId' AND em.Status = 'Booked' order by em.Date desc"; break;
+//     case 2:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId' AND em.Status = 'Booked' order by em.Date desc"; break;
 
-    case 3:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId'
-                                AND (em.Status= 'Paid' OR em.Status= 'CheckedOut' )  order by em.Date desc"; break;
+//     case 3:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId'
+//                                 AND (em.Status= 'Paid' OR em.Status= 'CheckedOut' )  order by em.Date desc"; break;
 
-    case 4:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId' AND em.Status= 'Cancelled' order by em.Date desc"; break;
+//     case 4:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId' AND em.Status= 'Cancelled' order by em.Date desc"; break;
 
-    case 5:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId' AND em.Status = 'Rejected' order by em.Date desc"; break;
+//     case 5:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId' AND em.Status = 'Rejected' order by em.Date desc"; break;
 
-    case 6:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId' AND em.Event_date < CURDATE() order by em.Date desc"; break;
+//     case 6:  $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId' AND em.Event_date < CURDATE() order by em.Date desc"; break;
 
 
 
-    default: $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
-                                event_booking em inner join event_list el on el.EventId = em.EventId
-                                inner join event_type et on el.EventTypeId = et.EventTypeId 
-                                where em.User_id = '$userId' order by em.Date desc"; break;
+//     default: $selectBooking =  "SELECT em.*,et.EventType,el.HallNumber FROM
+//                                 event_booking em inner join event_list el on el.EventId = em.EventId
+//                                 inner join event_type et on el.EventTypeId = et.EventTypeId 
+//                                 where em.User_id = '$userId' order by em.Date desc"; break;
 
       
-   }
-   $all = mysqli_query($con,$selectBooking);
+//    }
+//    $all = mysqli_query($con,$selectBooking);
   
-   if(mysqli_num_rows($all)>=1){
-    while($row=mysqli_fetch_assoc($all))
-    {
+//    if(mysqli_num_rows($all)>=1){
+//     while($row=mysqli_fetch_assoc($all))
+//     {
        
-        $eventBooking .='
-                      <div id="eventBooking" class="col-lg-4 col-md-6" >
-                          <div class="card card-margin">
-                              <div class="card-header no-border">
-                                  <h5 class="card-title">'.$row['Status'].'</h5>
-                              </div>
-                              <div class="card-body pt-0">
-                                  <div class="widget-49">
-                                      <div class="widget-49-title-wrapper">';
-                                      if($row['Status']=="Booked"){
-                                          $eventBooking .='   <div class="widget-49-date-primary"> ';
-                                      }
-                                      else if ($row['Status']=="Paid"){
-                                          $eventBooking .='   <div class="widget-49-date-success"> ';
-                                      }
-                                      else if ($row['Status']=="Cancelled"){
-                                          $eventBooking .='   <div class="widget-49-date-warning"> ';
-                                      } 
-                                      else if ($row['Status']=="Rejected"){
-                                          $eventBooking .='   <div class="widget-49-date-danger"> ';
-                                      } 
-                                      //checked Out
-                                      else{
-                                          $eventBooking .='   <div class="widget-49-date-success"> ';
-                                      }
-                                      $eventBooking .='  
-                                              <span class="widget-49-date-day">'.date('d',strtotime($row['Date'])).'</span>
-                                              <span class="widget-49-date-month">'.date('M',strtotime($row['Date'])).'</span>
-                                          </div>
-                                          <div class="widget-49-meeting-info">
-                                         <span class="font-weight-bold text-uppercase">'.$row['EventType'].'</span> 
-                                              <span class="widget-49-meeting-time">Hall No: '.$row['HallNumber'].'</span>
-                                              <span class="widget-49-meeting-time">Booked Date : '.$row['Date'].'</span>
-                                          </div>
-                                      </div>
-                                      <ul class="widget-49-meeting-points">
-                                          <li class="widget-49-meeting-item"><span class="font-weight-bold ">Event Date : '.$row['Event_date'].'</span></li>
-                                          <li class="widget-49-meeting-item"><span class="font-weight-bold ">Event Time : '.$row['EventTime'].'</span></li>
-                                          <li class="widget-49-meeting-item"><span class="font-weight-bold ">Package Limit : '.$row['Package'].' hrs</span></li>
+//         $eventBooking .='
+//                       <div id="eventBooking" class="col-lg-4 col-md-6" >
+//                           <div class="card card-margin">
+//                               <div class="card-header no-border">
+//                                   <h5 class="card-title">'.$row['Status'].'</h5>
+//                               </div>
+//                               <div class="card-body pt-0">
+//                                   <div class="widget-49">
+//                                       <div class="widget-49-title-wrapper">';
+//                                       if($row['Status']=="Booked"){
+//                                           $eventBooking .='   <div class="widget-49-date-primary"> ';
+//                                       }
+//                                       else if ($row['Status']=="Paid"){
+//                                           $eventBooking .='   <div class="widget-49-date-success"> ';
+//                                       }
+//                                       else if ($row['Status']=="Cancelled"){
+//                                           $eventBooking .='   <div class="widget-49-date-warning"> ';
+//                                       } 
+//                                       else if ($row['Status']=="Rejected"){
+//                                           $eventBooking .='   <div class="widget-49-date-danger"> ';
+//                                       } 
+//                                       //checked Out
+//                                       else{
+//                                           $eventBooking .='   <div class="widget-49-date-success"> ';
+//                                       }
+//                                       $eventBooking .='  
+//                                               <span class="widget-49-date-day">'.date('d',strtotime($row['Date'])).'</span>
+//                                               <span class="widget-49-date-month">'.date('M',strtotime($row['Date'])).'</span>
+//                                           </div>
+//                                           <div class="widget-49-meeting-info">
+//                                          <span class="font-weight-bold text-uppercase">'.$row['EventType'].'</span> 
+//                                               <span class="widget-49-meeting-time">Hall No: '.$row['HallNumber'].'</span>
+//                                               <span class="widget-49-meeting-time">Booked Date : '.$row['Date'].'</span>
+//                                           </div>
+//                                       </div>
+//                                       <ul class="widget-49-meeting-points">
+//                                           <li class="widget-49-meeting-item"><span class="font-weight-bold ">Event Date : '.$row['Event_date'].'</span></li>
+//                                           <li class="widget-49-meeting-item"><span class="font-weight-bold ">Event Time : '.$row['EventTime'].'</span></li>
+//                                           <li class="widget-49-meeting-item"><span class="font-weight-bold ">Package Limit : '.$row['Package'].' hrs</span></li>
                                           
-                                          <li class="widget-49-meeting-item"><span class="font-weight-bold ">Total Cost : <i class="fa fa-inr" aria-hidden="true"></i>'.$row['Amount'].'</span></li>
+//                                           <li class="widget-49-meeting-item"><span class="font-weight-bold ">Total Cost : <i class="fa fa-inr" aria-hidden="true"></i>'.$row['Amount'].'</span></li>
                                   
-                                          <li class="widget-49-meeting-item"><span>No of Guest : '.$row['NoOfGuest'].'</span></li>
-                                          <li class="widget-49-meeting-item"><span>Email : '.$row['Email'].'</span></li>
-                                          <li class="widget-49-meeting-item"><span>Phone number : '.$row['Phone_number'].'</span></li>
+//                                           <li class="widget-49-meeting-item"><span>No of Guest : '.$row['NoOfGuest'].'</span></li>
+//                                           <li class="widget-49-meeting-item"><span>Email : '.$row['Email'].'</span></li>
+//                                           <li class="widget-49-meeting-item"><span>Phone number : '.$row['Phone_number'].'</span></li>
                                       
                                   
                                       </ul>';
                                     //   if($row['Status']=="Booked"){
                                     //       $eventBooking .=' <div class="time">
                                     //       <a href="#" class="btn btn-primary btn-sm" onclick="setEventPaid(\''.$row["BookingId"].'\')">Pay</a>
+//                                       </ul>';
+//                                       if($row['Status']=="Booked"){
+//                                           $eventBooking .=' <div class="time">
+//                                           <a href="#" class="btn btn-primary btn-sm" onclick="setEventPaid(\''.$row["BookingId"].'\')">Pay</a>
                                           
                                     //       <a href="#" class="btn btn-danger btn-sm" onclick="confirmCancel(\''.$row["BookingId"].'\')">Cancel</a>
+//                                           <a href="#" class="btn btn-danger btn-sm" onclick="confirmCancel(\''.$row["BookingId"].'\')">Cancel</a>
 
                                     //         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
                                     //         <script>
@@ -579,6 +584,24 @@ if(isset($_POST['eventBooking'])){
                                     //                 }
                                     //             });
                                     //         }
+//                                             <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+//                                             <script>
+//                                             function confirmCancel(bookingId) {
+//                                                 Swal.fire({
+//                                                     title: "Are you sure?",
+//                                                     text: "You was not be able to revert this!",
+//                                                     icon: "warning",
+//                                                     showCancelButton: true,
+//                                                     confirmButtonColor: "#3085d6",
+//                                                     cancelButtonColor: "#d33",
+//                                                     confirmButtonText: "Yes, cancel it!"
+//                                                 }).then((result) => {
+//                                                     if (result.isConfirmed) {
+//                                                         // Send AJAX request to cancel booking
+//                                                         setCancel(bookingId);
+//                                                     }
+//                                                 });
+//                                             }
 
                                     //         function setCancel(bookingId) {
                                     //             // Send request to cancel_booking.php via AJAX
@@ -595,6 +618,21 @@ if(isset($_POST['eventBooking'])){
                                     //                 try {
                                     //                     let data = JSON.parse(text); // Try to parse JSON
                                     //                     console.log("Parsed JSON Response:", data); // Log parsed JSON response
+//                                             function setCancel(bookingId) {
+//                                                 // Send request to cancel_booking.php via AJAX
+//                                                 fetch("status_functions.php", {
+//                                                     method: "POST",
+//                                                     headers: {
+//                                                         "Content-Type": "application/x-www-form-urlencoded"
+//                                                     },
+//                                                     body: "BookingId=" + bookingId
+//                                                 })
+//                                                 .then(response => response.text())
+//                                                 .then(text => {
+//                                                     console.log("Raw Response:", text); // Log raw response
+//                                                     try {
+//                                                         let data = JSON.parse(text); // Try to parse JSON
+//                                                         console.log("Parsed JSON Response:", data); // Log parsed JSON response
 
                                     //                     if (data.success) {
                                     //                         Swal.fire({
@@ -630,6 +668,40 @@ if(isset($_POST['eventBooking'])){
                                     //             });
                                     //         }
                                     //         </script>
+//                                                         if (data.success) {
+//                                                             Swal.fire({
+//                                                                 title: "Cancelled!",
+//                                                                 text: data.message,
+//                                                                 icon: "success"
+//                                                             }).then(() => {
+//                                                                 window.location.href = "mybooking.php";   
+//                                                             });
+//                                                         } else {
+//                                                             Swal.fire({
+//                                                                 title: "Error!",
+//                                                                 text: data.message,
+//                                                                 icon: "error"
+//                                                             });
+//                                                         }
+//                                                     } catch (error) {
+//                                                         console.error("JSON Parse Error:", error);
+//                                                         Swal.fire({
+//                                                             title: "Error!",
+//                                                             text: "Invalid server response.",
+//                                                             icon: "error"
+//                                                         });
+//                                                     }
+//                                                 })
+//                                                 .catch(error => {
+//                                                     console.error("Fetch Error:", error);
+//                                                     Swal.fire({
+//                                                         title: "Error!",
+//                                                         text: "Failed to process your request.",
+//                                                         icon: "error"
+//                                                     });
+//                                                 });
+//                                             }
+//                                             </script>
 
 
                                     //       <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
@@ -644,12 +716,29 @@ if(isset($_POST['eventBooking'])){
                                     //   }
                                     //   else if ($row['Status']=="Cancelled"){
                                     //       $eventBooking .='       <div class="time">
+//                                           <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
+//                                           </div>	 ';
+//                                       }
+//                                       else if ($row['Status']=="Paid"){
+//                                           $eventBooking .='<form action="../include/pdf.php" method="POST" ><div class="time">
+//                                           <input type="hidden" value="'.$row['BookingId'].'"  name="eventBookingId" />
+//                                           <button type="submit" class="btn btn-primary btn-sm">Bill</button>
+//                                           <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
+//                                           </div></form> 	 ';
+//                                       }
+//                                       else if ($row['Status']=="Cancelled"){
+//                                           $eventBooking .='       <div class="time">
                                          
                                     //       <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                     //       </div>	';
                                     //   } 
                                     //   else if ($row['Status']=="Rejected"){
                                     //       $eventBooking .='       <div class="time">
+//                                           <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
+//                                           </div>	';
+//                                       } 
+//                                       else if ($row['Status']=="Rejected"){
+//                                           $eventBooking .='       <div class="time">
                           
                                     //       <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                     //       </div>	';
@@ -662,25 +751,36 @@ if(isset($_POST['eventBooking'])){
                                     //       <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
                                     //       </div></form> 	 ';
                                     //   }
+//                                           <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
+//                                           </div>	';
+//                                       }
+//                                       //checked Out
+//                                       else{
+//                                           $eventBooking .='<form action="../include/pdf.php" method="POST" ><div class="time">
+//                                           <input type="hidden" value="'.$row['BookingId'].'"  name="eventBookingId" />
+//                                           <button type="submit" class="btn btn-primary btn-sm">Bill</button>
+//                                           <span class="pull-right">Modified Date : '.$row['Modified_date'].'</span>
+//                                           </div></form> 	 ';
+//                                       }
                                       
-                   $eventBooking .=' </div>
-                              </div>
-                          </div>
-                      </div>';
-    }
-  }
-  else 
-  {
+//                    $eventBooking .=' </div>
+//                               </div>
+//                           </div>
+//                       </div>';
+//     }
+//   }
+//   else 
+//   {
   
-  $eventBooking.='</div> <br><br>
+//   $eventBooking.='</div> <br><br>
   
-       <p class="col-12 text-center text-danger" >No Booked Events are available</p>'
-      ;
+//        <p class="col-12 text-center text-danger" >No Booked Events are available</p>'
+//       ;
   
-  }
-  echo $eventBooking;
+//   }
+//   echo $eventBooking;
   
-  }
+//   }
   
 
 ?>

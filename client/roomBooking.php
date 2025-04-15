@@ -107,7 +107,7 @@ while($row = mysqli_fetch_assoc($result)){
                             </span>
                         </div>
                       
-                        <input id="contactno" type="tel" name="contactno" pattern="[789][0-9]{9}" placeholder="Phone Number" class="form-control bg-white border-md border-left-0 pl-3" required>
+                        <input id="contactno" type="tel" name="contactno" maxlength="10" pattern="[789][0-9]{9}" placeholder="Phone Number" class="form-control bg-white border-md border-left-0 pl-3" required>
                     </div>
                     </div>
 

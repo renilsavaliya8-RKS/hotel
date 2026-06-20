@@ -16,7 +16,7 @@ function generatePDF($result, $isRoomBooking = true) {
     $pdf->Rect(0, 0, 210, 40, 'F');
 
     // Add hotel logo
-    $pdf->Image('C:\xampp\htdocs\EkDantayHotel\assets\picture\blue.black.ekdantay.png', 10, 0, 40);
+    $pdf->Image('C:\xampp3\htdocs\EkDantayHotel\assets\picture\blue.black.ekdantay.png', 10, 0, 40);
 
     // Hotel Name in Header
     $pdf->SetFont('Arial', 'B', 20);

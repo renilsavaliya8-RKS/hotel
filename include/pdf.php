@@ -124,12 +124,12 @@ function sendEmailWithPDF($recipientEmail, $pdfPath) {
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = 'mahimangaming39@gmail.com';
+        $mail->Username = 'renilsavaliya8@gmail.com';
         $mail->Password = 'bzci yqyw zcev diqj';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
 
-        $mail->setFrom('mahimangaming39@gmail.com', 'Ek Dantay Hotel');
+        $mail->setFrom('renilsavaliya8@gmail.com', 'Ek Dantay Hotel');
         $mail->addAddress($recipientEmail);
         $mail->Subject = 'Your Booking Invoice';
         $mail->Body = 'Dear Customer, please find your invoice attached.';
